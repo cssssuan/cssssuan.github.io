@@ -126,4 +126,4 @@ if('IntersectionObserver' in window && !reduce.matches){
  },{threshold:.25})
  revealSales.observe(salesFigure)
 }
-get('prizes').innerHTML=["2022 GTQ 포토샵 1급","2021 제2회 한국섬유패션디자인 콘테스트 패션 부문 특선","2021 제2회 한국섬유패션디자인 콘테스트 텍스타일 부문 특선","2019 제5회 서울국제일러스트레이션 공모전 특선 〈개화기〉","2018 제4회 서울국제일러스트레이션 공모전 입선","2017 제15회 서울미술대상전 입선"].map(s=>'<div class=row><span>'+s.slice(0,4)+'</span><div>'+s.slice(5)+'</div></div>').join('')
+get('prizes').innerHTML=["2021 제2회 한국섬유패션디자인 콘테스트 패션 부문 특선","2021 제2회 한국섬유패션디자인 콘테스트 텍스타일 부문 특선","2019 제5회 서울국제일러스트레이션 공모전 특선 〈개화기〉","2018 제4회 서울국제일러스트레이션 공모전 입선","2017 제15회 서울미술대상전 입선"].map(s=>'<div class=row><span>'+s.slice(0,4)+'</span><div>'+s.slice(5)+'</div></div>').join('')

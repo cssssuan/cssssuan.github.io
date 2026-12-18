@@ -108,3 +108,11 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 }
 @media(max-height:680px) and (min-width:801px){#caption{display:none}#angles{margin-top:12px}}
 @media(max-height:560px){#angles small{display:none}#angles{font-size:10px}#fabric{max-height:16vh}}
+#skills{background:#f5f7fa}
+#skills h3{font:600 17px/1.5 -apple-system,sans-serif;letter-spacing:-.02em;margin:0 0 12px}
+#skills dl{display:grid;grid-template-columns:36% 1fr;margin:0;align-items:stretch}
+#skills dl+h3{margin-top:36px}
+#skills dt,#skills dd{border-top:1px solid #ccd2dc;padding:16px 0;margin:0}
+#skills dt{font-weight:600;color:#405b78;padding-right:12px}
+#skills dd{font-size:15px}
+@media(max-width:560px){#skills dl{grid-template-columns:1fr}#skills dt{padding:14px 0 0}#skills dd{border:0;padding:5px 0 14px}header nav{gap:12px}}
