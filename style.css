@@ -132,3 +132,13 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 .mix{height:7px;background:#25324b;margin:-6px 0 16px}.mix span{display:block;width:80%;height:100%;background:#b32c32}
 .vmd-grid figcaption{line-height:1.6;letter-spacing:.06em}.vmd-grid a{align-self:flex-start}
 @media(max-width:380px){header nav{gap:8px}header nav a{font-size:10px}header strong{font-size:22px}}
+.fieldwork{border-top:1px solid #8193a566;padding-top:38px;margin-top:42px}
+.fieldwork h4{font-size:clamp(22px,3vw,42px);letter-spacing:-.04em;margin:12px 0 30px}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.cases h5{font-size:clamp(19px,1.6vw,27px);margin:12px 0;line-height:1.45;letter-spacing:-.03em}
+.cases p{font-size:15px;color:#dae4ed}
+.cases details{padding:14px 0;border-top:1px solid #8193a566}
+.cases summary,.cases a{font-size:14px;color:#d4e9fb}
+.cases a:hover{color:white}
+@media(max-width:760px){.cases{grid-template-columns:1fr}.fieldwork{margin-top:32px}}
+.branch-data{margin-top:20px;border-color:#8193a566}.branch-data summary{font-size:16px}.branch-data strong{color:#cbe0f2;font:34px Georgia;display:block;margin:10px 0}.branch-data p{color:#d4e2ef}
