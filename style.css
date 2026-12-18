@@ -116,3 +116,19 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 #skills dt{font-weight:600;color:#405b78;padding-right:12px}
 #skills dd{font-size:15px}
 @media(max-width:560px){#skills dl{grid-template-columns:1fr}#skills dt{padding:14px 0 0}#skills dd{border:0;padding:5px 0 14px}header nav{gap:12px}}
+#styling{padding:6vw;background:#f5f2ec;color:#2c2927}
+#styling h2 i,#styling small{color:#765548}
+.vmd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3vw;margin-top:40px}
+.vmd-grid figure{margin:0;display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.vmd-grid svg{background:#262626;display:block;width:100%;height:auto;outline:1px solid #ffffff36;outline-offset:-12px}
+.vmd-grid figcaption{margin:18px 0 4px;font:11px/1.6 Arial,sans-serif;letter-spacing:.13em;color:#765548}
+.vmd-grid h3{font:600 clamp(18px,1.55vw,26px)/1.45 -apple-system,sans-serif;letter-spacing:-.04em}
+.vmd-grid p{font-size:15px;margin:0 0 18px;line-height:1.7}
+.vmd-grid .finding{border-top:1px solid #cec5bc;padding-top:16px;font-size:13px;margin-top:8px}
+.finding strong{display:block;font:normal clamp(28px,3vw,50px)/1.35 Georgia,serif;color:#803a31;letter-spacing:-.04em}
+.vmd-grid a{color:#65483d;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.vmd-note{border-top:1px solid #cec5bc;margin-top:32px;padding-top:20px;font-size:13px;color:#635b54;max-width:72em}
+@media(max-width:760px){.vmd-grid{grid-template-columns:1fr;gap:40px}.vmd-grid svg{height:330px}#styling h2{font-size:11vw}header nav{gap:10px}header nav a{font-size:11px}}
+.mix{height:7px;background:#25324b;margin:-6px 0 16px}.mix span{display:block;width:80%;height:100%;background:#b32c32}
+.vmd-grid figcaption{line-height:1.6;letter-spacing:.06em}.vmd-grid a{align-self:flex-start}
+@media(max-width:380px){header nav{gap:8px}header nav a{font-size:10px}header strong{font-size:22px}}
