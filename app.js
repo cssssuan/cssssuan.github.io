@@ -12,7 +12,42 @@ const looks=[
 [36,37,263,-26,-10,'#535965','Graphite','허리에서 갈라지는 겹과 짧은 상의를 조합해 철릭의 비례를 바꿨습니다.'],
 [40,41,263,-26,-10,'#242328','Ink black','쇄자갑의 고리를 와이어 니팅으로 풀어냈습니다. 검은 원단 위로 금속의 결이 보입니다.']]
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'), track=get('runway'),frame=get('portrait'),fabric=get('fabric')
-let index=-1,queued=false
+let index=-1,queued=false,angle=0
+const reel=frame.firstElementChild,slider=get('view'),turnNames=['정면','오른쪽 사선','오른쪽 옆면','오른쪽 뒷면','뒷면','왼쪽 뒷면','왼쪽 옆면','왼쪽 사선']
+const shots=turnNames.map((name,n)=>{
+ const img=n?new Image():reel.firstElementChild
+ img.alt='Steel blue · '+name
+ if(n){img.src=photo(101+n);reel.append(img)}
+ return img
+})
+function setAngle(n){
+ angle=n
+ slider.value=String(n)
+ get('angleName').textContent=turnNames[n]
+ slider.setAttribute('aria-valuetext',turnNames[n])
+ const show=shots[n].naturalWidth?n:0
+ shots.forEach((img,k)=>img.style.opacity=k===show?'1':'0')
+}
+shots.forEach((img,k)=>img.onload=()=>{if(k===angle)setAngle(k)})
+setAngle(0)
+let drag=null,swiped=false
+frame.onpointerdown=e=>{
+ swiped=false
+ if(index!==0||e.button!==0)return
+ drag={x:e.clientX,base:angle}
+ frame.setPointerCapture(e.pointerId)
+}
+frame.onpointermove=e=>{
+ if(!drag||index!==0)return
+ const dx=e.clientX-drag.x
+ if(Math.abs(dx)<7&&!swiped)return
+ swiped=true
+ setAngle((drag.base+Math.round(dx/Math.max(24,frame.clientWidth/8))%8+8)%8)
+}
+frame.onpointerup=frame.onpointercancel=()=>drag=null
+frame.ondragstart=()=>false
+slider.oninput=()=>setAngle(Number(slider.value))
+
 looks.forEach(([id,d,w,x,y],i)=>{
  let img=i?new Image():frame.firstElementChild
  img.style.cssText='--w:'+w+'%;--x:'+x+'%;--y:'+y+'%'
@@ -22,6 +57,7 @@ looks.forEach(([id,d,w,x,y],i)=>{
 function display(i){
  if(index===i)return
  index=i
+ get('angles').hidden=i!==0
  let [id,d,w,x,y,color,name,note]=looks[i]
  document.documentElement.style.setProperty('--accent',color)
  get('tone').textContent=name.toUpperCase();get('caption').textContent=note
@@ -37,21 +73,33 @@ function paint(p){
  el.style.clipPath='inset('+(100-100*fraction)+'% 0 0)'
  })
 }
+let lastTurn=-1
 function measure(){
  queued=false
  const box=track.getBoundingClientRect(),stage=track.firstElementChild
  const range=box.height-stage.offsetHeight
  if(reduce.matches||range<1)paint(Math.max(0,index))
- else paint(3*Math.max(0,Math.min(1,(get('progress').parentNode.offsetHeight-box.top)/range)))
+ else {
+ const position=5*Math.max(0,Math.min(1,(get('progress').parentNode.offsetHeight-box.top)/range))
+ const step=Math.round(Math.min(2,position)*4)
+ if(step!==lastTurn&&!drag){lastTurn=step;setAngle(step%8)}
+ paint(Math.max(0,position-2))
+}
+
  get('progress').style.transform='scaleX('+Math.max(0,Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)))+')'
 }
 function go(i){
  i=(i+4)%4
  if(reduce.matches){paint(i);return}
- scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*i/3,behavior:'smooth'})
+ scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*(i===0?0:(i+2)/5),behavior:'smooth'})
 }
 get('prev').onclick=()=>go(index-1);get('next').onclick=()=>go(index+1)
-frame.onclick=()=>show(0,projects[0][2].indexOf(looks[index][0]))
+frame.onclick=e=>{
+ if(swiped&&e&&e.detail){swiped=false;return}
+ if(index===0){group=['Steel blue · 다각도 촬영','촬영 컷',turnNames.map((_,i)=>101+i)];pos=angle;move(0);viewer.showModal()}
+ else show(0,projects[0][2].indexOf(looks[index][0]))
+}
+
 fabric.onclick=()=>show(0,projects[0][2].indexOf(looks[index][1]))
 function schedule(){if(!queued){queued=true;requestAnimationFrame(measure)}}
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduce.addEventListener('change',schedule);measure()
@@ -66,7 +114,7 @@ viewer.ontouchend=e=>{let dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>
 viewer.onclick=e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close()}}
 if('IntersectionObserver' in window&&!reduce.matches){
  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('waiting');io.unobserve(e.target)}}),{threshold:.06})
- document.querySelectorAll('#gallery button,.metric').forEach(el=>{el.classList.add('waiting');io.observe(el)})
+ document.querySelectorAll('#gallery button,.metric,.discovery').forEach(el=>{el.classList.add('waiting');io.observe(el)})
 }
 const salesFigure=document.querySelector('.sales-figure')
 if('IntersectionObserver' in window && !reduce.matches){
