@@ -68,16 +68,14 @@ if('IntersectionObserver' in window&&!reduce.matches){
  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('waiting');io.unobserve(e.target)}}),{threshold:.06})
  document.querySelectorAll('#gallery button,.metric').forEach(el=>{el.classList.add('waiting');io.observe(el)})
 }
-const switches=document.querySelectorAll('.periods button'),bars=document.querySelector('.chart')
-function compare(mode){
- switches.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)))
- const rates=mode?[null,74,25.2]:[0,74,117.9]
- rates.forEach((value,i)=>{
- let bar=bars.children[i]||bars.appendChild(document.createElement('div'))
- bar.style.height=(value||0)/1.25+'%'
- bar.innerHTML='<span>'+(value===null?'자료 없음':value===0?'기준':'+'+value.toFixed(1)+'%')+'</span><em>'+(i+3)+'월</em>'
- })
+const salesFigure=document.querySelector('.sales-figure')
+if('IntersectionObserver' in window && !reduce.matches){
+ const revealSales=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){
+     salesFigure.classList.add('rise')
+     revealSales.disconnect()
+   }
+ },{threshold:.25})
+ revealSales.observe(salesFigure)
 }
-switches.forEach((b,i)=>b.onclick=()=>compare(i));compare(0)
-
 get('prizes').innerHTML=["2022 GTQ 포토샵 1급","2021 제2회 한국섬유패션디자인 콘테스트 패션 부문 특선","2021 제2회 한국섬유패션디자인 콘테스트 텍스타일 부문 특선","2019 제5회 서울국제일러스트레이션 공모전 특선 〈개화기〉","2018 제4회 서울국제일러스트레이션 공모전 입선","2017 제15회 서울미술대상전 입선"].map(s=>'<div class=row><span>'+s.slice(0,4)+'</span><div>'+s.slice(5)+'</div></div>').join('')

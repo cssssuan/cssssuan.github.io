@@ -53,10 +53,29 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 }
 @media(max-height:560px){.stage{grid-template-columns:30% 45% 25%;grid-template-rows:minmax(0,1fr) 48px}.intro p,aside small,#caption,.legend{display:none}aside{grid-column:auto;display:block}#fabric{width:18vw}h1{font-size:min(12vw,19svh);margin:10px 0}aside h2{font-size:4vw}#portrait{height:min(100%,55vw)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}#runway{height:auto}.hint{visibility:hidden}}
-#sales{background:#1a2b3b;color:#f8f9fa}#sales small,#sales i{color:#b6cbdd}#sales h2{margin-bottom:45px}#sales h3{font-size:clamp(56px,8vw,128px);color:#cbe0f2}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end}.metric{transition:opacity .8s,transform .8s}.periods{display:flex;gap:16px;border-bottom:1px solid #8193a5}.periods button{font-size:14px;padding:10px 0;color:#b6cbdd}.periods button[aria-pressed=true]{color:white;box-shadow:inset 0 -2px white}.chart{display:flex;gap:3%;align-items:end;height:210px;margin-top:36px;border-bottom:1px solid #8193a5}.chart div{flex:1;background:#738fa9;position:relative;transition:height .55s}.chart div:last-child{background:#b6cbdd}.chart span{position:absolute;top:-28px;left:0;font:18px Georgia}.chart em{position:absolute;top:100%;font:13px/2.5 sans-serif;font-style:normal}.disclosure{font-size:13px;color:#c1cfdd;max-width:100%;margin:58px 0 0}#sales p{word-break:keep-all}
-@media(max-width:760px){.metrics{grid-template-columns:auto;gap:16px}.chart{height:150px}.periods button{font-size:13px}.chart span{font-size:15px}.intro p{line-height:1.55}.intro p br{display:block}}
+#sales{background:#1a2b3b;color:#f8f9fa}#sales small,#sales i{color:#b6cbdd}#sales h2{margin-bottom:45px}#sales h3{font-size:clamp(56px,8vw,128px);color:#cbe0f2}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:end}.metric{transition:opacity .8s,transform .8s}.disclosure{font-size:13px;color:#c1cfdd;max-width:100%;margin:58px 0 0}#sales p{word-break:keep-all}
+@media(max-width:760px){.metrics{grid-template-columns:auto;gap:16px}.intro p{line-height:1.55}.intro p br{display:block}}
 #runway{height:calc(320vh - var(--nav));height:calc(320svh - var(--nav))}
 .stage{height:calc(100vh - var(--nav));height:calc(100svh - var(--nav))}
 @media(prefers-reduced-motion:reduce){#runway{height:auto}}
 @media(max-width:370px){nav{gap:10px;font-size:11px}.hint{display:none}.intro .link{font-size:11px}}
 @media(min-width:801px) and (max-width:1050px){aside small{letter-spacing:0}aside p{font-size:12px}.intro p br{display:none}}
+.sales-figure{margin:0 0 32px}
+.sales-figure figcaption{display:flex;justify-content:space-between;font-size:14px;border-bottom:1px solid #8399ad66;padding-bottom:12px}
+.sales-figure figcaption span{color:#b6cbdd;font-size:13px}
+.sales-bars{display:flex;align-items:flex-end;gap:5%;height:clamp(155px,16vw,240px);border-bottom:1px solid #8193a5;margin-top:48px}
+.sales-bars div{position:relative;flex:1;height:var(--level);text-align:center;--fill:#68849d}
+.sales-bars div:nth-child(2){--fill:#93b2cd}
+.sales-bars div:last-child{--fill:#d1e6f7}
+.sales-bars div:before{content:"";position:absolute;inset:0;background:var(--fill);transform-origin:center bottom}
+.sales-bars strong,.sales-bars span{position:absolute;width:100%;left:0;top:-30px;font:clamp(16px,1.45vw,23px) Georgia,serif}
+.sales-bars span{top:calc(100% + 9px);font:14px sans-serif;color:#c7d6e6}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:0 4vw;border-top:1px solid #8193a566;margin-top:36px;padding-top:28px}
+.roles h4{grid-column:1/-1;font-size:21px;margin:0 0 18px}.roles p{margin:8px 0 0;line-height:1.75;font-size:15px}
+@media(max-width:760px){.roles{grid-template-columns:1fr;row-gap:20px}.roles h4{margin:0}.sales-figure{margin:0}.disclosure{margin-top:56px}.sales-bars strong{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){
+.rise .sales-bars div:before{animation:grow .88s var(--delay) both}
+.rise .sales-bars strong{animation:appear .38s calc(var(--delay) + .49s) both}
+@keyframes grow{0%{transform:scaleY(0)}65%{transform:scaleY(1.05)}83%{transform:scaleY(.985)}100%{transform:scaleY(1)}}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+}
