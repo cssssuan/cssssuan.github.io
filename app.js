@@ -686,6 +686,8 @@ function paint(p){
  el.style.clipPath='inset('+(100-100*fraction)+'% 0 0)'
  })
 }
+// Reserve the last scroll interval for viewing the final look.
+const lookEnd=5, runwaySteps=lookEnd+1
 let lastTurn=-1
 function measure(){
  queued=false
@@ -693,7 +695,7 @@ function measure(){
  const range=box.height-stage.offsetHeight
  if(reduce.matches||range<1)paint(Math.max(0,index))
  else {
- const position=5*Math.max(0,Math.min(1,(get('progress').parentNode.offsetHeight-box.top)/range))
+ const position=Math.min(lookEnd,runwaySteps*Math.max(0,(get('progress').parentNode.offsetHeight-box.top)/range))
  const step=Math.round(Math.min(2,position)*4)
  if(step!==lastTurn&&!drag){lastTurn=step;setAngle(step%8)}
  paint(Math.max(0,position-2))
@@ -704,7 +706,7 @@ function measure(){
 function go(i){
  i=(i+4)%4
  if(reduce.matches||track.offsetHeight<=track.firstElementChild.offsetHeight){paint(i);return}
- scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*(i===0?0:(i+2)/5),behavior:'smooth'})
+ scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*(i===0?0:(i+2)/runwaySteps),behavior:'smooth'})
 }
 get('prev').onclick=()=>go(index-1);get('next').onclick=()=>go(index+1)
 frame.onclick=e=>{

@@ -96,7 +96,7 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 .intent b{font:600 18px var(--sc-type)}.rating span{font-size:22px}
 .ratio{background:#70879f;height:9px}.ratio div{background:#cee4f7;width:86.8%;height:100%;transform-origin:left;transition:transform 1s .18s}.waiting .ratio div{transform:scaleX(0)}
 .scale{display:flex;justify-content:space-between;font-size:13px;margin-top:6px}
-@media(min-height:561px) and (prefers-reduced-motion:no-preference){#runway{height:460vh;height:460svh}}
+@media(min-height:561px) and (prefers-reduced-motion:no-preference){#runway{height:534vh;height:534svh}}
 @media(max-width:800px) and (min-height:561px){
 #angles:not([hidden]){grid-column:1/-1;display:flex;align-items:center;max-width:none;gap:10px;font-size:12px;margin-top:5px}
 #angles input{width:auto;flex:1;min-width:60px}
@@ -326,21 +326,20 @@ small{font-weight:500;letter-spacing:.09em;line-height:1.5}
 #styling:lang(ko) h3{letter-spacing:-.035em;line-height:1.45;font-weight:600}
 #styling .share:hover{opacity:.85;color:inherit}
 
-/* Lift the entire bar and its value together without stretching the data. */
+/* Keep the chart baseline fixed during hover and the initial reveal. */
 @media (any-hover:hover) and (any-pointer:fine){
  .sales-bars>div:hover::before{filter:brightness(1.12)}
  .sales-bars>div:hover>span{color:white}
 }
 @media (any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference){
  .sales-bars>div::before,.sales-bars>div>strong{
-  translate:0 0;
-  transition:translate .25s ease-out,filter .2s ease-out,box-shadow .25s ease-out;
+  transition:top .24s ease-out,filter .2s ease-out;
  }
  .sales-bars>div:hover::before,.sales-bars>div:hover>strong{
-  translate:0 -8px;
-  transition:translate .42s cubic-bezier(.22,1.95,.38,1),filter .18s ease-out,box-shadow .2s ease-out;
+  transition:top .43s cubic-bezier(.22,1.7,.38,1),filter .18s ease-out;
  }
- .sales-bars>div:hover::before{box-shadow:0 7px 12px -4px #09152199}
+ .sales-bars>div:hover::before{top:-12px;bottom:0}
+ .sales-bars>div:hover>strong{top:-42px}
 }
 
 h2,.study h3,header strong,.portrait-slot{font-family:Georgia,"Times New Roman",serif}
