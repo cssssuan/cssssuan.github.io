@@ -96,7 +96,7 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 .intent b{font:600 18px var(--sc-type)}.rating span{font-size:22px}
 .ratio{background:#70879f;height:9px}.ratio div{background:#cee4f7;width:86.8%;height:100%;transform-origin:left;transition:transform 1s .18s}.waiting .ratio div{transform:scaleX(0)}
 .scale{display:flex;justify-content:space-between;font-size:13px;margin-top:6px}
-@media(min-height:561px) and (prefers-reduced-motion:no-preference){#runway{height:534vh;height:534svh}}
+@media(min-height:561px) and (prefers-reduced-motion:no-preference){#runway{height:calc(var(--runway-length,696)*1vh - var(--nav));height:calc(var(--runway-length,696)*1svh - var(--nav))}}
 @media(max-width:800px) and (min-height:561px){
 #angles:not([hidden]){grid-column:1/-1;display:flex;align-items:center;max-width:none;gap:10px;font-size:12px;margin-top:5px}
 #angles input{width:auto;flex:1;min-width:60px}
@@ -351,3 +351,6 @@ h2,.study h3,header strong{font-family:Georgia,"Times New Roman",serif}
 #sales .metric p{max-width:31em}
 #sales .intent{display:block;max-width:42em;margin:24px 0}
 #discovery>p{max-width:48em}
+
+#portrait .look-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;clip-path:inset(100% 0 0)}
+#portrait .look-layer img{background:white}

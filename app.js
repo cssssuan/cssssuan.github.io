@@ -663,7 +663,11 @@ slider.oninput=()=>setAngle(Number(slider.value))
 looks.forEach(([id,d,w,x,y],i)=>{
  let img=i?new Image():frame.firstElementChild
  img.style.cssText='--w:'+w+'%;--x:'+x+'%;--y:'+y+'%'
- if(i){img.alt=tr('March of Warriors 착장 ')+(i+1);img.decoding='async';frame.append(img)}
+ if(i){img.alt=tr('March of Warriors 착장 ')+(i+1);img.decoding='async'
+  const layer=document.createElement('span')
+  layer.className='look-layer'
+  layer.append(img)
+  frame.append(layer)}
  const btn=document.createElement('button');btn.textContent='0'+(i+1);btn.setAttribute('aria-label',(i+1)+tr('번 착장'));btn.onclick=()=>go(i);get('steps').append(btn)
 })
 function display(i){
@@ -678,17 +682,30 @@ function display(i){
  if(!reduce.matches&&fabric.animate)fabric.animate([{opacity:.2,transform:'translateY(7px)'},{opacity:1,transform:'none'}],{duration:360})
 }
 function paint(p){
- let i=Math.round(p);display(i)
- ;[...frame.children].forEach((el,k)=>{
- el.style.visibility=(k===i||innerWidth>900)?'visible':'hidden'
- if(!k)return
- if(p>=k-.88&&!el.src)el.src=photo(looks[k][0])
- let fraction=innerWidth<=900 ? Number(k<=i) : Math.min(1,Math.max(0,(p-k+.76)/.52))
- el.style.clipPath='inset('+(100-100*fraction)+'% 0 0)'
+ display(Math.round(p))
+ ;[...frame.children].forEach((layer,k)=>{
+  if(!k)return
+  const img=layer.firstElementChild
+  const fraction=Math.max(0,Math.min(1,p-k+1))
+  layer.style.clipPath='inset('+(100*(1-fraction))+'% 0 0)'
+  if(p>=k-1&&!img.src)img.src=photo(looks[k][0])
  })
 }
-// Reserve the last scroll interval for viewing the final look.
-const lookEnd=5, runwaySteps=lookEnd+1
+// Scroll distances in hundredths of the viewport. The first interval is the angle reel.
+const reelLength=146, pauseLength=35, revealLength=90, endHold=75
+const interval=pauseLength+revealLength
+const runwayLength=reelLength+interval*(looks.length-1)+endHold
+track.style.setProperty('--runway-length',String(runwayLength+100))
+function lookAt(distance){
+ const elapsed=Math.max(0,distance-reelLength)
+ const from=Math.floor(elapsed/interval)
+ if(from>=looks.length-1)return looks.length-1
+ const t=Math.max(0,Math.min(1,(elapsed-from*interval-pauseLength)/revealLength))
+ return from+t*t*(3-2*t)
+}
+function lookStop(i){
+ return i===0?0:(reelLength+i*interval+pauseLength/2)/runwayLength
+}
 let lastTurn=-1
 function measure(){
  queued=false
@@ -696,18 +713,18 @@ function measure(){
  const range=box.height-stage.offsetHeight
  if(reduce.matches||range<1)paint(Math.max(0,index))
  else {
- const position=Math.min(lookEnd,runwaySteps*Math.max(0,(get('progress').parentNode.offsetHeight-box.top)/range))
- const step=Math.round(Math.min(2,position)*4)
+ const position=runwayLength*Math.max(0,Math.min(1,(get('progress').parentNode.offsetHeight-box.top)/range))
+ const step=Math.round(Math.min(1,position/reelLength)*8)
  if(step!==lastTurn&&!drag){lastTurn=step;setAngle(step%8)}
- paint(Math.max(0,position-2))
+ paint(lookAt(position))
 }
 
  get('progress').style.transform='scaleX('+Math.max(0,Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)))+')'
 }
 function go(i){
- i=(i+4)%4
+ i=(i+looks.length)%looks.length
  if(reduce.matches||track.offsetHeight<=track.firstElementChild.offsetHeight){paint(i);return}
- scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*(i===0?0:(i+2)/runwaySteps),behavior:'smooth'})
+ scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*lookStop(i),behavior:'smooth'})
 }
 get('prev').onclick=()=>go(index-1);get('next').onclick=()=>go(index+1)
 frame.onclick=e=>{
@@ -722,7 +739,7 @@ addEventListener('scroll',schedule,{passive:true});addEventListener('resize',sch
 let group,pos
 function openStyling(i){
 
- group=['Entrance Styling',tr('쇼룸 입구 진열'),[211,212,213]]
+ group=['Entrance Styling',tr('쇼룸 입구 진열'),[211,214,213]]
  pos=i
  move(0)
  viewer.showModal()
