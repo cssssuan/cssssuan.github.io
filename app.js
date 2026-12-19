@@ -1,10 +1,7 @@
 const projects=[
-['March of Warriors','졸업 컬렉션',[27,28,29,30,32,33,34,36,37,38,40,41,42,25,26],204,-7,-10],
-['Rococo','패션 아트',[4],330,-82,-34],
-['Draping','입체 재단',[6,7],320,-110,-55],
-['Construction','의복 제작',[8,9],310,-105,-53],
-['Line drawings','패션 도식화',[11,12],158,-28,-21],
-['Identity','브랜딩과 웹 디자인',[14,16,18,19,21],210,-1,-28]]
+['March of Warriors','졸업 컬렉션',[27,28,29,30,32,33,34,36,37,38,40,41,42,25,26],204,-7,-10,'2021.11 촬영'],
+['Rococo','패션 아트',[4],330,-82,-34,'2018.06'],
+['Illusion City','브랜딩 · 웹 디자인',[14,16,18,19,21],210,-1,-28,'2020.06 브랜딩　/　2020.12 웹 디자인']]
 const get=id=>document.getElementById(id),viewer=get('viewer'),photo=id=>'images/suan'+id+'.jpg'
 const looks=[
 [27,29,278,-87,-8,'#47698a','Steel blue','철릭의 허리선에서 출발해 푸른 원단 위로 긴 레이스를 겹쳤습니다.'],
@@ -103,10 +100,16 @@ frame.onclick=e=>{
 fabric.onclick=()=>show(0,projects[0][2].indexOf(looks[index][1]))
 function schedule(){if(!queued){queued=true;requestAnimationFrame(measure)}}
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduce.addEventListener('change',schedule);measure()
-projects.forEach(([name,ko,ids,w,x,y],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}　↗</small><h3>${name}</h3></button>`))
+projects.forEach(([name,ko,ids,w,x,y,date],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}　↗</small><h3>${name}</h3><span class="project-date">${date}</span></button>`))
 let group,pos
+function openStyling(i){
+ group=['Entrance styling','쇼룸 입구 진열',[201,202,203]]
+ pos=i
+ move(0)
+ viewer.showModal()
+}
 function show(i,start=0){group=projects[i];pos=start;move(0);viewer.showModal()}
-function move(n){let a=group[2];pos=(pos+n+a.length)%a.length;get('slide').src=photo(a[pos]);get('slide').alt=group[1]+' '+(pos+1);get('title').textContent=group[0];get('count').textContent=(pos+1)+' / '+a.length;viewer.querySelectorAll('.bar:last-child button').forEach(b=>b.hidden=a.length===1)}
+function move(n){let a=group[2];pos=(pos+n+a.length)%a.length;get('slide').src=photo(a[pos]);get('slide').alt=group[1]+' '+(pos+1);get('title').textContent=group[0]+(group===projects[2]?(pos<3?' · 2020.06':' · 2020.12'):group[6]?' · '+group[6]:'');get('count').textContent=(pos+1)+' / '+a.length;viewer.querySelectorAll('.bar:last-child button').forEach(b=>b.hidden=a.length===1)}
 viewer.onkeydown=e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)}
 let startX=0
 viewer.ontouchstart=e=>startX=e.touches[0].clientX
