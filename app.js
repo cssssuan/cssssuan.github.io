@@ -892,3 +892,77 @@ if(document.body){
   if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){menu(false);toggle.focus()}
  })
 }
+
+// Desktop pointer feedback. Keep the native pointer and the lookbook drag controls.
+;(() => {
+ const enabled=matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)')
+ const halo=document.createElement('div')
+ halo.className='pointer-halo'
+ halo.setAttribute('aria-hidden','true')
+ document.body.append(halo)
+ let target=null, bounds=null, frameId=0, live=false, x=0, y=0, tx=0, ty=0
+ function release(){
+  if(target){
+   target.classList.remove('lit-card')
+   for(const key of ['--pitch','--yaw','--light-x','--light-y'])target.style.removeProperty(key)
+  }
+  target=bounds=null
+ }
+ function reset(){
+  release()
+  live=false
+  halo.classList.remove('visible','over')
+  cancelAnimationFrame(frameId)
+  frameId=0
+ }
+ function draw(){
+  x+=(tx-x)*.29
+  y+=(ty-y)*.29
+  halo.style.transform='translate3d('+x+'px,'+y+'px,0)'
+  if(target){
+   const u=Math.max(0,Math.min(1,(tx-bounds.left)/bounds.width))
+   const v=Math.max(0,Math.min(1,(ty-bounds.top)/bounds.height))
+   target.style.setProperty('--pitch',(0.5-v)*4+'deg')
+   target.style.setProperty('--yaw',(u-0.5)*5+'deg')
+   target.style.setProperty('--light-x',u*100+'%')
+   target.style.setProperty('--light-y',v*100+'%')
+  }
+  frameId=Math.abs(tx-x)+Math.abs(ty-y)>.3?requestAnimationFrame(draw):0
+ }
+ function move(e){
+  if(!enabled.matches)return
+  if(e.pointerType!=='mouse'||e.buttons||e.target.closest('dialog,input,select')){if(live)reset();return}
+  tx=e.clientX;ty=e.clientY
+  if(!live){x=tx;y=ty;live=true;halo.classList.add('visible')}
+  halo.classList.toggle('over',!!e.target.closest('button,a,summary'))
+  const next=e.target.closest('.crop,.display-photo,#fabric')
+  if(next!==target){
+   release()
+   if(next){
+    bounds=next.getBoundingClientRect()
+    target=next
+    target.classList.add('lit-card')
+   }
+  }
+  if(!frameId)frameId=requestAnimationFrame(draw)
+ }
+ document.addEventListener('pointermove',move,{passive:true})
+ document.addEventListener('pointerdown',e=>{
+  if(!enabled.matches||e.pointerType!=='mouse'||e.button!==0||e.target.closest('dialog,input,select'))return
+  reset()
+  if(!halo.animate)return
+  const pulse=document.createElement('div')
+  pulse.className='pointer-pulse'
+  pulse.style.left=e.clientX+'px';pulse.style.top=e.clientY+'px'
+  pulse.setAttribute('aria-hidden','true')
+  document.body.append(pulse)
+  const motion=pulse.animate([{transform:'scale(.35)',opacity:.85},{transform:'scale(2)',opacity:0}],{duration:400,easing:'ease-out'})
+  motion.onfinish=motion.oncancel=()=>pulse.remove()
+ },{passive:true})
+ document.documentElement.addEventListener('pointerleave',reset)
+ document.addEventListener('pointercancel',reset)
+ document.addEventListener('keydown',reset)
+ document.addEventListener('visibilitychange',reset)
+ for(const event of ['scroll','blur','resize'])window.addEventListener(event,reset,{passive:true})
+ enabled.addEventListener('change',reset)
+})()
