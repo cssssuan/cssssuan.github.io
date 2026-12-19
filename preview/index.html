@@ -1,0 +1,178 @@
+<!doctype html><html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>
+(() => {
+  function clearOldProjectLink() {
+    if (!/^#(collection|rococo|illusion)(?:ㅍ|%E3%85%8D)?$/i.test(location.hash)) return
+    try { history.replaceState(history.state, '', location.href.split('#')[0]) } catch {}
+  }
+  clearOldProjectLink()
+  addEventListener('hashchange', clearOldProjectLink)
+  const nav = performance.getEntriesByType?.('navigation')[0]
+  const reload = nav ? nav.type === 'reload' : performance.navigation?.type === 1
+  if (!reload) return
+  const previous = history.scrollRestoration
+  if (previous) history.scrollRestoration = 'manual'
+  if (location.hash) {
+    try { history.replaceState(history.state, '', location.href.split('#')[0]) }
+    catch { /* Local previews may restrict history changes. */ }
+  }
+  let interacted = false
+  const mark = () => { interacted = true }
+  const inputs = ['pointerdown', 'wheel', 'touchstart', 'keydown']
+  inputs.forEach(type => addEventListener(type, mark, {passive:true}))
+  function reset() {
+    if (interacted) return
+    const style = document.documentElement.style
+    const saved = style.scrollBehavior
+    style.scrollBehavior = 'auto'
+    window.scrollTo(0, 0)
+    style.scrollBehavior = saved
+  }
+  addEventListener('DOMContentLoaded', reset, {once:true})
+  addEventListener('pageshow', event => {
+    if (!event.persisted) reset()
+    requestAnimationFrame(() => {
+      if (!event.persisted) reset()
+      if (previous) history.scrollRestoration = previous
+      inputs.forEach(type => removeEventListener(type, mark))
+    })
+  }, {once:true})
+})()
+</script><title>Suan Cho — 조수안 · Fashion & Customer Experience</title>
+<meta name="description" content="로에일 한남 쇼룸 매니저 조수안의 포트폴리오. 졸업 컬렉션부터 매장 진열, 고객 경험 기획과 운영 성과까지.">
+<meta property="og:type" content="website"><meta property="og:title" content="Suan Cho — 조수안 · Fashion & Customer Experience">
+<meta property="og:description" content="로에일 한남 쇼룸 매니저 조수안의 포트폴리오. 졸업 컬렉션부터 매장 진열, 고객 경험 기획과 운영 성과까지."><meta property="og:image" content="https://cssssuan.github.io/images/suan101.jpg">
+<meta property="og:image:alt" content="March of Warriors · Steel blue"><meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%231c334a'/%3E%3Ctext x='5' y='46' fill='white' font-family='Georgia,serif' font-style='italic' font-size='42'%3ESC%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Suan Cho","alternateName":"조수안","jobTitle":"Showroom Manager","knowsLanguage":["ko","en","fr"]}</script><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=1b6877932050"><link rel="preload" as="image" href="../images/suan101.jpg"></head>
+<body id="top">
+<header><a href="#top" aria-label="조수안 홈"><strong>SC<span>✳</span></strong></a><button type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false">MENU +</button><nav id="site-nav"><a href="#brief">한눈에 보기</a><a href="#work">작업</a><a href="#styling">진열</a><a href="#sales">실적</a><a href="#profile">경력</a><a href="#skills">역량</a><a href="#awards">수상</a></nav><a class="skip" href="#work">룩북 건너뛰기 ↓</a><select id="locale" aria-label="Language"><option value="ko">KO</option><option value="en">EN</option><option value="fr">FR</option></select><div id="progress"></div></header><main class="portfolio">
+<div id="runway"><div class="stage">
+<div class="intro"><small>조수안　/　PORTFOLIO</small><h1>Suan<br><i>Cho</i></h1><strong class="position">패션디자인 전공 · 쇼룸 매니저</strong><p>로에일 한남 쇼룸에서 <br>매장 운영과 입구 코디를 맡고 있습니다.</p><div class="quick"><a href="#brief">한눈에 보기 ↘</a><a href="../Suan-Cho-CV.pdf?v=dcee7da3d551" download>이력서 PDF ↓</a></div></div>
+<button id="portrait" aria-label="착장 크게 보기"><span class="turn"><img src="../images/suan101.jpg" alt="블루 레이스를 겹친 첫 번째 착장" fetchpriority="high"></span></button>
+<aside><small>GRADUATION COLLECTION</small><h2>March of<br><i>Warriors</i></h2>
+<button id="fabric" aria-label="소재 상세 사진 보기"></button>
+<div class="legend"><span id="swatch"></span><b id="tone"></b>　↗</div>
+<p id="caption"></p><div id="angles"><label for="view">다각도 촬영 · <span id="angleName">정면</span></label><input id="view" type="range" min="0" max="7" step="1" value="0" aria-label="첫 착장 촬영 각도"><small>스크롤 또는 좌우 드래그</small></div></aside>
+<div class="controls"><span class="hint">SCROLL　↓</span>
+<div id="steps" aria-label="착장 선택"></div>
+<div class="arrows"><button id="prev" aria-label="이전 착장">←</button><button id="next" aria-label="다음 착장">→</button></div></div></div></div>
+<section id="brief"><small>SUAN CHO　/　LOEIL HANNAM</small>
+
+
+<div class="study"><div><h2>Showroom <i>work</i></h2></div><div><a class="case-row" href="#styling"><small>01 / VISUAL MERCHANDISING</small><span>쇼룸 입구 코디와 품목별 판매 기록</span></a><a class="case-row" href="#campaign"><small>02 / CUSTOMER EXPERIENCE</small><span>한남점 행사 기획과 외국어 안내지 제작</span></a><a class="case-row" href="#research"><small>03 / MARKET RESEARCH</small><span>샤오홍슈 상품 탭 활용 제안</span></a><a class="case-row" href="#operations"><small>04 / STORE MANAGEMENT</small><span>성수점 운영과 신입 교육</span></a><a class="case-row" href="#sales"><small>05 / SALES</small><span>한남점과 성수점 매출 비교</span></a><a class="case-row" href="#discovery"><small>06 / LOCAL DISCOVERY</small><span>구글 지도 길찾기 요청 분석</span></a></div></div></section>
+<section id="work"><small>01 / PORTFOLIO</small><h2>Selected <i>work</i></h2>
+<a class="link" href="march-of-warriors.html#part1">네 벌의 옷에 쓴 원단과 와이어 니팅 ↗</a>
+<div class="grid" id="gallery">
+<a class="project-card" href="march-of-warriors.html"><span class="crop" style="view-transition-name:art-0;--w:204%;--x:-7%;--y:-10%"><img src="../images/suan27.jpg" loading="eager" alt=""></span><small>01 / <span>졸업 컬렉션</span></small><h3>March of Warriors</h3><span class="project-date">2021.11 촬영</span></a>
+<a class="project-card" href="rococo.html"><span class="crop" style="view-transition-name:art-1;--w:330%;--x:-82%;--y:-34%"><img src="../images/suan4.jpg" loading="eager" alt=""></span><small>02 / <span>패션 아트</span></small><h3>Rococo</h3><span class="project-date">2018.06</span></a>
+<a class="project-card" href="illusion-city.html"><span class="crop" style="view-transition-name:art-2;--w:210%;--x:-1%;--y:-28%"><img src="../images/suan14.jpg" loading="eager" alt=""></span><small>03 / <span>브랜딩 · 웹 디자인</span></small><h3>Illusion City</h3><span class="project-date">2020.06 브랜딩　/　2020.12 웹 디자인</span></a>
+</div></section>
+<article id="styling">
+<small>LOEIL　/　VISUAL MERCHANDISING</small>
+<h2>Entrance <i>styling</i></h2>
+<p>제가 맡은 로에일 쇼룸 입구 코디 세 가지입니다.</p>
+<div class="vmd-grid">
+<figure>
+<button type="button" class="display-photo" onclick="openStyling(0)" aria-label="레드 블루종과 아이보리 도트 스커트 진열 사진 확대"><img src="../images/suan211.jpg" width="450" height="600" loading="lazy" alt="로에일 쇼룸 입구에 진열한 레드 블루종과 아이보리 도트 스커트"><span aria-hidden="true">↗</span></button>
+<figcaption>01　/　RED &amp; IVORY</figcaption>
+<h3>레드 블루종과 도트 스커트</h3>
+<p>빨간 블루종이 먼저 눈에 들어오게 스커트와 목선은 아이보리로 맞췄습니다.</p>
+<p>9월에 팔린 블루종 다섯 벌 중 네 벌은 빨간색이었습니다. 함께 진열한 도트 스커트는 아이보리와 블랙이 같은 수량으로 팔렸습니다.</p>
+<a href="https://loeil.co.kr/product/detail.html?cate_no=153&amp;display_group=1&amp;product_no=7152" target="_blank" rel="noopener">레드 블루종 보기 ↗</a>
+</figure>
+<figure>
+<button type="button" class="display-photo" onclick="openStyling(1)" aria-label="베이지 트렌치와 브라운 팬츠 진열 사진 확대"><img src="../images/suan214.jpg" width="450" height="600" loading="lazy" alt="로에일 쇼룸 입구에 진열한 베이지 트렌치와 브라운 팬츠"><span aria-hidden="true">↗</span></button>
+<figcaption>02　/　BEIGE &amp; BROWN</figcaption>
+<h3>크롭 트렌치와 브라운 팬츠</h3>
+<p>베이지 트렌치와 짙은 갈색 바지 사이로 흰 이너가 조금 보이게 입혔습니다.</p><p>10월 6일부터 31일까지 베이지 트렌치는 여섯 벌이 팔렸습니다.</p>
+<a href="https://loeil.co.kr/product/detail.html?cate_no=153&amp;display_group=1&amp;product_no=7573" target="_blank" rel="noopener">베이지 트렌치 보기 ↗</a>
+</figure>
+<figure>
+<button type="button" class="display-photo" onclick="openStyling(2)" aria-label="차콜 코트와 체크 스커트 진열 사진 확대"><img src="../images/suan213.jpg" width="450" height="600" loading="lazy" alt="로에일 쇼룸 입구에 진열한 차콜 코트와 체크 스커트"><span aria-hidden="true">↗</span></button>
+<figcaption>03　/　CHARCOAL &amp; IVORY</figcaption>
+<h3>차콜 코트와 체크 스커트</h3>
+<p>아이보리 머플러를 목에 두르고 코트 밑으로 체크가 보이게 했습니다.</p>
+<p>코트와 스커트, 머플러가 잘 팔려서 입구 코디를 한 주 더 유지했습니다. 11월 17일부터 12월 3일까지 세 품목은 모든 색상을 합쳐 10점이 팔렸습니다.</p>
+<a href="https://loeil.co.kr/product/detail.html?cate_no=56&amp;display_group=1&amp;product_no=7808" target="_blank" rel="noopener">체크 스커트 보기 ↗</a>　<a href="https://loeil.co.kr/product/detail.html?cate_no=77&amp;display_group=1&amp;product_no=7797" target="_blank" rel="noopener">머플러 보기 ↗</a>
+</figure>
+</div>
+<p class="vmd-note">2026년 로에일 판매표에서 품목별로 집계했습니다.</p>
+</article>
+<section id="sales">
+<small>LOEIL　/　HANNAM SHOWROOM　　 2026.03 – 05</small>
+<h2>Showroom <i>sales</i></h2>
+<div class="metrics">
+<div class="metric"><p>제가 맡은 한남 쇼룸은 2026년 3월부터 5월까지 두 달 연속 매출이 올랐습니다. 5월 매출은 3월의 두 배를 넘었습니다.</p></div>
+<figure class="sales-figure"><figcaption>월별 매출 규모 <span>3월 대비 증가율</span></figcaption>
+<div class="sales-bars">
+<div style="--level:45.89%;--delay:0ms"><span>3월</span></div>
+<div style="--level:79.85%;--delay:140ms"><strong>+74.0%</strong><span>4월</span></div>
+<div style="--level:100%;--delay:280ms"><strong>+117.9%</strong><span>5월</span></div>
+</div></figure></div>
+<p class="disclosure">로에일 매장별 월 매출 집계 · 입구 진열 사례와는 기간이 다릅니다.</p>
+<details class="branch-data"><summary>한남점과 성수점 매출 비교</summary>
+<p>3월부터 5월까지 한남점과 성수점에서 늘어난 매출의 약 64%가 한남점에서 나왔습니다. 두 매장 매출에서 한남점이 차지하는 비중은 32.3%에서 44.1%로 올랐습니다.</p>
+</details>
+<div class="discovery" id="discovery">
+
+<small>GOOGLE BUSINESS PROFILE　/　LOEIL HANNAM</small>
+<h4>구글 지도에서 한남점을 찾은 고객들</h4>
+<p>2026년 7월부터 11월까지 한남점 구글 프로필 조회 수는 전년 같은 기간보다 199.2% 늘었습니다. 프로필에서 일어난 상호작용은 40.7%, 길찾기 요청은 22.1% 늘었습니다.</p>
+<div class="intent"><div>
+<div class="ratio" aria-hidden="true"><div></div></div><div class="scale"><span>길찾기 86.8%</span><span>웹사이트 클릭 13.2%</span></div></div>
+</div><p class="source">기록 당시 구글 리뷰는 66개였고 평점은 5점 만점에 5점이었습니다. 길찾기 요청 수는 실제 방문자 수와 다릅니다.</p>
+</div><div class="fieldwork">
+<small>HANNAM　/　CUSTOMER JOURNEY</small>
+<h4>한남점 행사와 샤오홍슈 제안</h4>
+<div class="cases">
+<div id="campaign"><small>01　/　행사 기획 · 팸플릿 제작</small>
+<h5>한남점 행사 안내지</h5>
+<p>한 장에 구글 지도와 카카오 채널 QR 코드를 나란히 넣었습니다. 각 코드 옆에는 참여 방법과 할인 조건을 한국어, 영어, 중국어로 적었습니다.</p>
+<details><summary>행사 구성 보기</summary>
+<p>구매 후 구글 지도에 리뷰나 착장 사진을 올리면 5%, 카카오 채널을 추가하고 쿠폰을 보여주면 5% 할인하는 행사였습니다. 채널별 참여 수는 따로 집계하지 않았습니다.</p>
+<a class="link" href="https://pf.kakao.com/_xaxiVxgb" target="_blank" rel="noopener">로에일 스튜디오 카카오 채널 ↗</a>
+</details></div>
+<div id="research"><small>02　/　시장 조사 · 제안서 작성</small>
+<h5>샤오홍슈 상품 탭 활용안</h5>
+<p>중화권 고객들이 귀국한 뒤에도 온라인으로 살 수 있는지 물어봤습니다. 패션 브랜드 7곳이 샤오홍슈를 어떻게 쓰는지 조사하고, 매장에서 본 옷을 상품 탭에서 다시 찾을 수 있게 하자고 제안했습니다.</p>
+</div></div></div>
+<div class="roles" id="operations">
+<h4>성수 쇼룸 근무</h4><div><small>01　/　운영</small><p>매니저가 자리를 비운 날에는 제가 매장 운영을 맡았습니다.</p></div>
+<div><small>02　/　신입 교육</small><p>매주 본사 회의에서 정한 내용을 매장에 적용하고 신입 직원에게 업무를 가르쳤습니다.</p></div>
+<div><small>03　/　고객 응대와 SNS</small><p>매장에서 고객을 응대하고 브랜드 SNS에 올릴 콘텐츠도 직접 만들어 게시했습니다.</p></div></div>
+</section>
+
+<section id="profile" class="bio">
+<div class="portrait-slot" aria-hidden="true">증명사진 넣기</div>
+<div><small>02 / ABOUT ME　·　SEOUL</small>
+<h2>Suan <i>Cho</i></h2>
+<p>패션디자인을 전공했습니다. 페넥 쇼룸에서 일한 뒤 프랑스에서 1년간 지냈습니다. 그동안 현지에서 옷을 바잉했습니다. 로에일에서는 성수점을 거쳐 한남점에서 일하고 있습니다.</p>
+<div class="bio-links"><a href="../Suan-Cho-CV.pdf?v=dcee7da3d551" download>이력서 내려받기 ↓</a></div></div></section>
+<section class=split id=experience><div><small>02 / CAREER</small><h2>Experience</h2></div><div>
+<div class=row id="loeil"><span>2025.10 — 현재<br>2024.07 — 2025.08</span><div><strong>로에일 · 매니저</strong><br>성수점에서 일한 뒤 2025년 10월 매니저로 다시 입사했습니다.</div></div>
+<div class=row id="france"><span>2023.04 — 2024.04<br>프랑스 체류</span><div>패션 바잉 경험<br>영어와 프랑스어로 현지 판매자와 소통하며 상품을 구매했습니다. 촬영, 검수, 포장과 주문 관리도 맡았습니다.</div></div>
+<div class=row id="fennec"><span>2022.01 — 2023.03</span><div>페넥 · 쇼룸 스태프<br>혼자 근무하며 진열과 재고 관리, 고객 상담, 결제를 맡았습니다.</div></div>
+<div class=row id="folder"><span>2019.09 — 2020.01</span><div>폴더 · 고객 응대, 결제, 재고 및 진열 관리</div></div><div class=row id="topten"><span>2019.02 — 2019.05</span><div>탑텐 · 매장 운영, 재고 및 진열 관리</div></div></div></section>
+<section class="split" id="skills">
+<div><small>03 / TOOLS &amp; LANGUAGES</small><h2>Skills</h2></div>
+<div>
+<h3>디자인 도구</h3>
+<dl>
+<dt>Adobe Photoshop</dt><dd><strong>GTQ 포토샵 1급</strong> · 2022년 취득<br>상품 이미지 편집과 상세 페이지 디자인</dd>
+<dt>Adobe Illustrator</dt><dd><strong>중급</strong><br>의상 도식화와 브랜드 로고 제작</dd>
+<dt>Adobe Premiere Pro</dt><dd><strong>초중급</strong><br>독학으로 익힌 컷 편집과 짧은 영상 제작</dd>
+</dl>
+<h3>언어</h3>
+<dl>
+<dt>한국어</dt><dd>모국어</dd>
+<dt>영어</dt><dd>일상 회화</dd>
+<dt>프랑스어</dt><dd>기초 회화 · 프랑스 거주 1년</dd>
+</dl>
+</div></section>
+<section class=split id=awards><div><small>04 / RECOGNITION</small><h2>Awards</h2></div><div id=prizes></div></section>
+
+</main><footer>© SUAN CHO　조수안<a href="#top">맨 위로 ↑</a></footer>
+<dialog id=viewer aria-labelledby="title"><div class=bar><span id=title></span><button onclick="viewer.close()">닫기 ×</button></div><img id=slide alt=""><div class=bar><button onclick="move(-1)">← 이전</button><span id=count></span><button onclick="move(1)">다음 →</button></div></dialog>
+<script src="app.js?v=7a3181565cb8"></script></body></html>
