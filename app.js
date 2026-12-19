@@ -35,14 +35,6 @@ const translations={
   "SUAN CHO / PORTFOLIO",
   "SUAN CHO / PORTFOLIO"
  ],
- "패션디자인을 전공한 쇼룸 매니저입니다.": [
-  "I manage a showroom.",
-  "Je dirige un showroom."
- ],
- "전체 작업 보기 ↘": [
-  "Explore work ↘",
-  "Voir les projets ↘"
- ],
  "다각도 촬영 ·": [
   "Views ·",
   "Vues ·"
@@ -59,25 +51,9 @@ const translations={
   "Red jacket ↗",
   "Blouson rouge ↗"
  ],
- "26일간 6점": [
-  "6 sold in 26 days",
-  "6 en 26 jours"
- ],
- "10월 6일 – 31일 · 베이지 트렌치": [
-  "6–31 October · Beige trench",
-  "6–31 octobre · Trench beige"
- ],
  "베이지 트렌치 보기 ↗": [
   "Beige trench ↗",
   "Trench beige ↗"
- ],
- "1주 연장": [
-  "1 extra week",
-  "1 semaine de plus"
- ],
- "겨울 코디 진열 기간": [
-  "Winter display",
-  "Durée de la présentation"
  ],
  "체크 스커트 보기 ↗": [
   "Checked skirt ↗",
@@ -86,10 +62,6 @@ const translations={
  "머플러 보기 ↗": [
   "Scarf ↗",
   "Écharpe ↗"
- ],
- "로에일 한남 쇼룸 · 매니저 조수안": [
-  "LOEIL Hannam · Manager Suan Cho",
-  "LOEIL Hannam · Responsable Suan Cho"
  ],
  "월별 매출 규모": [
   "Monthly sales",
@@ -115,10 +87,6 @@ const translations={
   "Profile views",
   "Vues de la fiche"
  ],
- "프로필 상호작용": [
-  "Interactions",
-  "Interactions"
- ],
  "길찾기 요청": [
   "Direction requests",
   "Itinéraires"
@@ -130,10 +98,6 @@ const translations={
  "웹사이트 클릭 13.2%": [
   "Website clicks 13.2%",
   "Clics vers le site 13,2 %"
- ],
- "리뷰 66개 · 화면 기록 시점": [
-  "66 reviews at capture",
-  "66 avis lors du relevé"
  ],
  "01　/　행사 기획 · 팸플릿 제작": [
   "01 / Event and leaflet design",
@@ -234,10 +198,6 @@ const translations={
  "프랑스어": [
   "French",
   "Français"
- ],
- "특선 3건 · 입선 2건": [
-  "3 special mentions · 2 selections",
-  "3 mentions spéciales · 2 sélections"
  ],
  "© SUAN CHO　조수안": [
   "© SUAN CHO",
@@ -391,10 +351,6 @@ const translations={
   "Red jacket with ivory dotted skirt",
   "Blouson rouge et jupe ivoire à pois"
  ],
- "블루종 레드 80%, 다크 네이비 20%": [
-  "Red 80%, dark navy 20%",
-  "Rouge 80 %, marine 20 %"
- ],
  "베이지 트렌치와 브라운 팬츠 진열 사진 확대": [
   "Enlarge beige trench display",
   "Agrandir le trench beige"
@@ -431,18 +387,6 @@ const translations={
   "Overview ↘",
   "Aperçu ↘"
  ],
- "한남점 매출 · 2026년 3월 대비 5월": [
-  "Hannam sales · May vs March 2026",
-  "Ventes à Hannam · mai vs mars 2026"
- ],
- "한남점 Google 평점 · 기록 당시 리뷰 66개": [
-  "Google rating · 66 reviews at capture",
-  "Note Google · 66 avis au relevé"
- ],
- "한국어 모국어 · 영어 회화 · 프랑스어 기초": [
-  "Native Korean · Conversational English · Basic French",
-  "Coréen natif · Anglais courant du quotidien · Français élémentaire"
- ],
  "로에일 한남 쇼룸에서": [
   "I manage LOEIL Hannam",
   "Je dirige le showroom LOEIL à Hannam"
@@ -467,25 +411,9 @@ const translations={
   "I paired a vivid red jacket with an ivory dotted skirt and repeated the light tone at the neck.",
   "Une jupe ivoire à pois équilibre le blouson rouge vif. Le col reprend cette note claire."
  ],
- "9월에 팔린 하이넥 코튼 블루종 5점 중 4점이 레드였습니다.": [
-  "4 of 5 high-neck cotton jackets sold in September were red.",
-  "En septembre, 4 des 5 blousons en coton à col montant vendus étaient rouges."
- ],
- "같이 진열한 도트 스커트는 아이보리와 블랙이 반씩 팔렸습니다.": [
-  "Red outsold dark navy four to one. Ivory and black each accounted for half of the dotted skirts sold.",
-  "Le rouge s’est vendu quatre fois plus que le bleu marine. Les jupes à pois se répartissaient à parts égales entre ivoire et noir."
- ],
  "크롭 트렌치와 브라운 팬츠": [
   "Layering with length",
   "Jeu de longueurs"
- ],
- "짧은 트렌치 밑으로 흰 이너가 보이게 했습니다. 베이지와 짙은 갈색 사이에 흰색이 한 줄 들어갑니다.": [
-  "A long white layer below a cropped trench separates beige from deep brown.",
-  "Un haut blanc dépasse du trench court et sépare le beige du brun foncé."
- ],
- "판매 기록은 트렌치만 남아 있습니다.": [
-  "Of the three pieces, only trench sales could be verified. Joint purchases were not tracked.",
-  "Seules les ventes du trench ont pu être vérifiées. Les achats groupés restent inconnus."
  ],
  "차콜 코트와 체크 스커트": [
   "Winter at the neckline",
@@ -495,49 +423,21 @@ const translations={
   "An ivory scarf brings light to the face above a charcoal coat and a glimpse of checks.",
   "Une écharpe ivoire éclaire le visage au-dessus du manteau anthracite et de la jupe à carreaux."
  ],
- "매장에서 세 품목의 판매가 늘어 같은 코디를 한 주 더 뒀습니다. 11월 17일부터 12월 3일까지 색상을 합쳐 총 10점이 팔렸습니다.": [
-  "After staff observed stronger sales, I kept the look for another week. The three items sold ten units across all colours from 17 November to 3 December.",
-  "L’équipe ayant observé une hausse des ventes, j’ai prolongé la présentation d’une semaine. Du 17 novembre au 3 décembre, dix pièces ont été vendues, tous coloris confondus."
- ],
  "2026년 로에일 판매표에서 품목별로 집계했습니다. 진열 전후를 따로 기록하지 않아 코디에 따른 판매 증가분은 알 수 없습니다.": [
   "I styled these displays in 2026. Colour shares reflect units sold during each period. Without before-and-after counts, the sales effect of styling cannot be isolated.",
   "J’ai réalisé ces présentations en 2026. Les parts par couleur reposent sur les ventes de chaque période. Sans relevés avant et après, l’effet du stylisme reste inconnu."
- ],
- "5월 한남점 매출은 3월의 2.18배였습니다.": [
-  "Monthly sales at the showroom I managed grew for two consecutive months. May sales reached 2.18 times March sales.",
-  "Les ventes du showroom que je dirigeais ont progressé deux mois de suite. En mai elles atteignaient 2,18 fois celles de mars."
  ],
  "로에일 매장별 월 매출 집계 · 입구 진열 사례와는 기간이 다릅니다.": [
   "Source · LOEIL monthly store totals. The entrance displays cover a separate period.",
   "Source · Ventes mensuelles par boutique LOEIL. Les présentations concernent une autre période."
  ],
  "한남점과 성수점 매출 비교": [
-  "Hannam’s share of growth across two stores",
-  "Part de Hannam dans la hausse des deux boutiques"
- ],
- "3월에서 5월 사이 두 지점의 매출 증가분 중 한남점 몫입니다. 두 지점 전체 매출에서 한남점 비중은 32.3%에서 44.1%로 올랐습니다.": [
-  "Hannam contributed about 64% of the combined increase at Hannam and Seongsu between March and May. Its share of sales rose 11.8 percentage points, from 32.3% to 44.1%.",
-  "De mars à mai, Hannam représente environ 64 % de la hausse cumulée avec Seongsu. Sa part des ventes passe de 32,3 % à 44,1 %, soit 11,8 points de plus."
+  "Sales in Hannam and Seongsu",
+  "Ventes à Hannam et Seongsu"
  ],
  "구글 지도에서 한남점을 찾은 고객들": [
   "Finding the showroom",
   "Trouver le showroom"
- ],
- "한남점 Google 비즈니스 프로필 · 2026년 7–11월, 전년 동기 대비": [
-  "Hannam Google Business Profile, July–November 2026 versus the same months a year earlier.",
-  "Fiche Google de Hannam, de juillet à novembre 2026, par rapport à la même période un an plus tôt."
- ],
- "가장 많이 누른 버튼은 길찾기였습니다.": [
-  "86.8% of interactions were direction requests",
-  "86,8 % des interactions concernent les itinéraires"
- ],
- "매장 사진을 다시 고른다면 골목에서 보이는 간판과 출입구를 첫 두 장에 넣겠습니다.": [
-  "I would lead with two photos showing the sign from the alley and the entrance.",
-  "Je choisirais deux premières photos montrant l’enseigne depuis la ruelle et l’entrée."
- ],
- "길찾기 요청은 실제 방문 수와 다릅니다. 행사 전후의 평점 변화는 따로 집계하지 않았습니다.": [
-  "Requests do not count visits. The rating and review total are a snapshot. Campaign results were not tracked separately.",
-  "Une demande d’itinéraire ne garantit pas une visite. La note et les avis sont un instantané. L’effet de l’événement reste inconnu."
  ],
  "한남점 행사와 샤오홍슈 제안": [
   "After the showroom visit",
@@ -631,18 +531,6 @@ const translations={
   "I studied fashion design and worked at Fennec. I spent seven months in France, where I sourced clothing, then joined LOEIL in Seongsu. I now manage Hannam.",
   "Après des études de stylisme et un poste chez Fennec, j’ai passé sept mois en France où j’ai travaillé dans les achats de mode. Chez LOEIL, j’ai commencé à Seongsu et je dirige aujourd’hui le showroom de Hannam."
  ],
- "입구 코디 세 가지와 품목별 판매량": [
-  "Three displays and sales by item",
-  "Trois tenues et ventes par article"
- ],
- "한남점 행사 기획과 3개 국어 안내지": [
-  "Hannam event and trilingual leaflet",
-  "Événement à Hannam et dépliant trilingue"
- ],
- "패션 브랜드 7곳의 샤오홍슈 운영 조사": [
-  "Seven fashion brands on Xiaohongshu",
-  "Sept marques sur Xiaohongshu"
- ],
  "성수점 운영과 신입 교육": [
   "Seongsu operations and staff training",
   "Gestion et formation à Seongsu"
@@ -650,6 +538,50 @@ const translations={
  "구글 지도 길찾기 요청 분석": [
   "Direction requests on Google Maps",
   "Itinéraires sur Google Maps"
+ ],
+ "쇼룸 입구 코디와 품목별 판매 기록": [
+  "Entrance styling and sales by item",
+  "Tenues à l’entrée et ventes par article"
+ ],
+ "한남점 행사 기획과 외국어 안내지 제작": [
+  "Hannam event and multilingual leaflet",
+  "Événement à Hannam et dépliant multilingue"
+ ],
+ "샤오홍슈 상품 탭 활용 제안": [
+  "Xiaohongshu product tab proposal",
+  "Proposition de fiches produits sur Xiaohongshu"
+ ],
+ "9월에 팔린 블루종 다섯 벌 중 네 벌은 빨간색이었습니다. 함께 진열한 도트 스커트는 아이보리와 블랙이 같은 수량으로 팔렸습니다.": [
+  "Four of the five jackets sold in September were red. The dotted skirt sold equally well in ivory and black.",
+  "En septembre, quatre des cinq blousons vendus étaient rouges. La jupe à pois s’est vendue autant en ivoire qu’en noir."
+ ],
+ "베이지 트렌치와 짙은 갈색 바지 사이로 흰 이너가 조금 보이게 입혔습니다.": [
+  "I let the white top show just below the beige trench, above the dark brown trousers.",
+  "J’ai laissé dépasser le haut blanc entre le trench beige et le pantalon brun."
+ ],
+ "10월 6일부터 31일까지 베이지 트렌치는 여섯 벌이 팔렸습니다.": [
+  "Six beige trench coats sold between 6 and 31 October.",
+  "Du 6 au 31 octobre, six trenchs beiges ont été vendus."
+ ],
+ "코트와 스커트, 머플러가 잘 팔려서 입구 코디를 한 주 더 유지했습니다. 11월 17일부터 12월 3일까지 세 품목은 모든 색상을 합쳐 10점이 팔렸습니다.": [
+  "Sales of the coat, skirt and scarf picked up, so I kept the display for another week. Together they sold ten units across all colours from 17 November to 3 December.",
+  "Les ventes du manteau, de la jupe et de l’écharpe ont progressé. J’ai donc gardé la tenue une semaine de plus. Du 17 novembre au 3 décembre, dix pièces ont été vendues, tous coloris confondus."
+ ],
+ "제가 맡은 한남 쇼룸은 2026년 3월부터 5월까지 두 달 연속 매출이 올랐습니다. 5월 매출은 3월의 두 배를 넘었습니다.": [
+  "At the Hannam showroom I managed, monthly sales rose in April and again in May 2026. May sales were more than double those of March.",
+  "Les ventes du showroom de Hannam que je dirigeais ont augmenté en avril puis en mai 2026. En mai, elles dépassaient le double des ventes de mars."
+ ],
+ "3월부터 5월까지 한남점과 성수점에서 늘어난 매출의 약 64%가 한남점에서 나왔습니다. 두 매장 매출에서 한남점이 차지하는 비중은 32.3%에서 44.1%로 올랐습니다.": [
+  "Hannam accounted for about 64% of the two stores’ combined increase from March to May. Its share of sales rose from 32.3% to 44.1%.",
+  "De mars à mai, Hannam représente environ 64 % de la hausse cumulée des deux boutiques. Sa part des ventes passe de 32,3 % à 44,1 %."
+ ],
+ "2026년 7월부터 11월까지 한남점 구글 프로필 조회 수는 전년 같은 기간보다 199.2% 늘었습니다. 프로필에서 일어난 상호작용은 40.7%, 길찾기 요청은 22.1% 늘었습니다.": [
+  "From July to November 2026, views of the Hannam Google profile rose 199.2% year over year. Interactions increased by 40.7% and direction requests by 22.1%.",
+  "De juillet à novembre 2026, les vues de la fiche Google de Hannam ont augmenté de 199,2 % sur un an. Les interactions ont progressé de 40,7 % et les demandes d’itinéraire de 22,1 %."
+ ],
+ "기록 당시 구글 리뷰는 66개였고 평점은 5점 만점에 5점이었습니다. 길찾기 요청 수는 실제 방문자 수와 다릅니다.": [
+  "At the time of capture, the store had 66 Google reviews and a 5.0 out of 5 rating. Direction requests do not measure visits.",
+  "Lors du relevé, la boutique comptait 66 avis Google et une note de 5 sur 5. Les demandes d’itinéraire ne mesurent pas les visites."
  ]
 }
 const chooser=document.getElementById('locale')
@@ -851,7 +783,23 @@ if(typeof document.querySelectorAll==='function'&&document.body){
  })
  const nav=[...document.querySelectorAll('header nav a')]
  const timeline=[...document.querySelectorAll('#experience .row')]
- const panels=[...document.querySelectorAll('.numbers>a,.study .case-row,#gallery button,.vmd-grid figure,.cases>div,#experience .row')]
+ let hoveredJob=null
+ function clearJob(){
+  if(hoveredJob){hoveredJob=null;refresh()}
+ }
+ for(const job of timeline){
+  job.addEventListener('pointerenter',event=>{
+   if(event.pointerType!=='mouse')return
+   hoveredJob=job
+   refresh()
+  })
+  const leave=()=>{if(hoveredJob===job)clearJob()}
+  job.addEventListener('pointerleave',leave)
+  job.addEventListener('pointercancel',leave)
+ }
+ addEventListener('blur',clearJob)
+ document.addEventListener('visibilitychange',clearJob)
+ const panels=[...document.querySelectorAll('.study .case-row,#gallery button,.vmd-grid figure,.cases>div,#experience .row')]
  if('IntersectionObserver' in window){
   const reveal=new IntersectionObserver(entries=>{
    for(const item of entries)if(item.isIntersecting){
@@ -866,7 +814,7 @@ if(typeof document.querySelectorAll==='function'&&document.body){
   scheduled=false
   const active=nav.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=innerHeight*.34).pop()
   nav.forEach(a=>{if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
-  const row=timeline.filter(r=>r.getBoundingClientRect().top<=innerHeight*.56).pop()
+  const row=hoveredJob||timeline.filter(r=>r.getBoundingClientRect().top<=innerHeight*.56).pop()
   timeline.forEach(r=>r.classList.toggle('now',r===row))
  }
  function refresh(){if(!scheduled){scheduled=true;requestAnimationFrame(updateSection)}}

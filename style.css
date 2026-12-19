@@ -10,7 +10,7 @@ nav,.skip{font:600 13px var(--sc-type);letter-spacing:0}
 #runway{height:calc(320svh - var(--nav));position:relative}
 .stage{position:sticky;top:var(--nav);height:calc(100svh - var(--nav));display:grid;grid-template-columns:31% 46% 23%;align-items:center;padding:2vh 5vw 0;grid-template-rows:minmax(0,1fr) 72px;overflow:hidden}
 .intro{z-index:1;pointer-events:none}.intro a{pointer-events:auto}
-h1{font:normal min(13vw,21svh)/.79 var(--sc-type);letter-spacing:-.085em;margin:5vh 0}
+h1{font:normal min(13vw,21svh)/.79 "Times New Roman",serif;letter-spacing:-.085em;margin:5vh 0}
 h1 i{padding-left:3vw}i,small{color:var(--accent);transition:color .4s}
 .intro p,aside p{font-size:clamp(13px,1.05vw,17px);line-height:1.8;letter-spacing:-.02em}
 .intro .link{font-size:14px;margin-top:1vh}
@@ -305,35 +305,23 @@ nav a[aria-current]{box-shadow:inset 0 -2px currentColor}
  .lit-card:after{content:'';pointer-events:none;position:absolute;inset:0;background:radial-gradient(circle at var(--light-x,50%) var(--light-y,50%),#ffffff24,transparent 48%)}
 }
 /* SC typography */
-:root{--sc-type:"Archivo","Hahmlet","AppleMyungjo","Batang",serif;--sc-display:"Archivo","Helvetica Neue",Arial,sans-serif}
+:root{--sc-type:Arial,"Hahmlet","AppleMyungjo","Batang",serif;--sc-display:Georgia,serif}
 body{font-family:var(--sc-type);font-size:15.5px;line-height:1.85;letter-spacing:-.012em}
-h1,h2,.study h3,.numbers strong,.metric h3,.portrait-slot,header strong{font-family:var(--sc-display);font-weight:500;letter-spacing:-.055em}
-h1{font-size:min(11.8vw,19.5svh);letter-spacing:-.075em;line-height:.86}
-h1 i{font-weight:400;padding-left:2vw}
-h2,.study h3{line-height:1.03}
-h2 i,.study h3 i{font-weight:400}
-header strong{font-weight:600}
+.numbers strong,.metric h3{font-family:var(--sc-display);font-weight:500;letter-spacing:-.055em}
 small,.project-date,.row span,.numbers strong,.sales-bars strong{font-variant-numeric:tabular-nums}
 small{font-weight:500;letter-spacing:.09em;line-height:1.5}
 .position,.bio h3,.study .case-row span,.cases h5,.vmd-grid h3{font-family:var(--sc-type);font-weight:600;letter-spacing:-.025em}
 #sales p,.bio p,.study p,.row,.vmd-grid p{line-height:1.85}
-#experience h2{font-size:clamp(30px,4.7vw,86px)}
-aside h2{font-size:min(3.85vw,6.2svh)}
-@media(max-width:800px) and (min-height:561px){
- .stage .intro h1{font-size:min(15.4vw,10.6svh)}
- aside h2{font-size:clamp(20px,5.7vw,35px)}
- #experience h2{font-size:10vw}
-}
+
 @media(max-width:560px) and (min-height:561px){
- .stage .intro h1{font-size:min(15.2vw,9svh)}
  .stage .intro small{letter-spacing:.02em}
  .stage .intro .position{line-height:1.55}
  .numbers a:last-child strong{font-size:27px}
 }
-@media(max-height:560px){aside h2{font-size:3.6vw}}
+
 
 /* Entrance styling */
-#styling{--sc-type:"Archivo","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-family:var(--sc-type)}
+#styling{--sc-type:Arial,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-family:var(--sc-type)}
 #styling:lang(ko) p{letter-spacing:-.018em;line-height:1.8}
 #styling:lang(ko) h3{letter-spacing:-.035em;line-height:1.45;font-weight:600}
 #styling .share:hover{opacity:.85;color:inherit}
@@ -354,3 +342,18 @@ aside h2{font-size:min(3.85vw,6.2svh)}
  }
  .sales-bars>div:hover::before{box-shadow:0 7px 12px -4px #09152199}
 }
+
+h2,.study h3,header strong,.portrait-slot{font-family:Georgia,"Times New Roman",serif}
+@media (prefers-reduced-motion:no-preference){
+ #experience .row::before{transition:box-shadow .23s ease,transform .32s cubic-bezier(.18,1.75,.42,1)}
+ #experience .row.now::before{transform:scale(1.16)}
+ #experience .row span{transition:color .2s ease}
+}
+
+#steps button,.sales-bars strong,.branch-data strong,header span{font-family:Georgia,serif}
+#brief .study{margin-top:20px}
+#brief .study h2{font-size:clamp(34px,5.4vw,92px);margin-top:0}
+#sales .metrics{align-items:center}
+#sales .metric p{max-width:31em}
+#sales .intent{display:block;max-width:42em;margin:24px 0}
+#discovery>p{max-width:48em}
