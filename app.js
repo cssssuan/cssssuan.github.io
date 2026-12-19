@@ -892,3 +892,12 @@ if(document.body){
  for(const event of ['scroll','blur','resize'])window.addEventListener(event,reset,{passive:true})
  enabled.addEventListener('change',reset)
 })()
+
+// Keep the current language across file and web navigation.
+if(column>=0){
+ for(const link of document.querySelectorAll('#work a[href]')){
+  const dest=new URL(link.href)
+  dest.searchParams.set('lang',language)
+  link.href=dest.href
+ }
+}
