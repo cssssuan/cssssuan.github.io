@@ -149,8 +149,8 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 .display-photo span{position:absolute;bottom:12px;right:12px;border-radius:50%;background:#fff;color:#202734;font-size:18px;line-height:36px;width:36px}
 @media(hover:hover){.display-photo:hover img{transform:scale(1.035)}}
 @media(max-width:760px){#gallery{grid-template-columns:1fr;gap:36px}#gallery h3{margin:8px 0;font-size:32px}#viewer #title{font-size:14px;max-width:72%}}
-.view-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:32px;font-size:13px;color:#624b42}
-.view-tools+.vmd-grid{margin-top:18px;align-items:start}
+
+.vmd-grid{margin-top:18px;align-items:start}
 .vmd-grid figure,.vmd-grid .display-photo,#gallery button,.stage>*{min-width:0;max-width:100%}
 .vmd-grid .display-photo{display:block;position:relative;aspect-ratio:3/4;flex:none;isolation:isolate;contain:paint}
 .vmd-grid .display-photo img{position:absolute;inset:0;object-fit:contain;object-position:50% 50%;transform:none}
@@ -161,7 +161,7 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 #portrait .turn img{transition:none}
 @media(max-width:900px){
 .vmd-grid,#gallery{grid-template-columns:minmax(0,1fr);gap:42px;width:100%;max-width:540px;margin-inline:auto}
-.vmd-grid figure{display:block;width:100%}.view-tools{max-width:540px;margin-inline:auto}
+.vmd-grid figure{display:block;width:100%}
 #portrait{isolation:isolate;contain:paint}
 }
 @media(max-width:800px) and (min-height:561px){

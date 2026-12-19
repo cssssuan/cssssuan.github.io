@@ -103,18 +103,9 @@ function schedule(){if(!queued){queued=true;requestAnimationFrame(measure)}}
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduce.addEventListener('change',schedule);measure()
 projects.forEach(([name,ko,ids,w,x,y,date],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}　↗</small><h3>${name}</h3><span class="project-date">${date}</span></button>`))
 let group,pos
-let originalPhotos=false
-get('view-source').onclick=()=>{
- originalPhotos=!originalPhotos
- const ctrl=get('view-source')
- ctrl.setAttribute('aria-pressed',String(originalPhotos))
- ctrl.textContent=originalPhotos?'보정본 보기':'원본 사진 보기'
- get('view-label').textContent=originalPhotos?'쇼룸 현장 사진':'AI로 구도와 배경을 맞춘 이미지'
- document.querySelectorAll('.display-photo img').forEach((img,k)=>{img.src=photo((originalPhotos?201:211)+k)})
-}
 function openStyling(i){
 
- group=[originalPhotos?'현장 원본':'AI 구도 보정본','쇼룸 입구 진열',originalPhotos?[201,202,203]:[211,212,213]]
+ group=['Entrance Styling','쇼룸 입구 진열',[211,212,213]]
  pos=i
  move(0)
  viewer.showModal()
