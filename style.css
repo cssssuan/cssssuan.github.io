@@ -377,3 +377,15 @@ h2,.study h3,header strong{font-family:Georgia,"Times New Roman",serif}
 #gallery .crop{aspect-ratio:4/5;width:100%;margin:0 auto 20px}
 #gallery .project-card h3{font-size:clamp(25px,2.5vw,36px);margin:9px auto}
 @media(max-width:760px){#gallery{max-width:420px;grid-template-columns:1fr}}
+
+@media (prefers-color-scheme:dark){
+ #runway h1{color:var(--look-tint,#dcecff)}
+ #runway h1 i,#runway aside h2 i,#runway small{color:var(--look-ink,#94c5fa)}
+ #runway #steps button[aria-current=true]::after{background:var(--look-ink,#94c5fa)}
+}
+@media (prefers-color-scheme:dark) and (prefers-reduced-motion:no-preference){
+ #runway h1{transition:color .4s}
+}
+@media (prefers-reduced-motion:reduce){
+ #runway h1 i,#runway aside h2 i,#runway small{transition:none}
+}

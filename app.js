@@ -672,6 +672,14 @@ function display(i){
  get('angles').hidden=i!==0
  let [id,d,w,x,y,color,name,note]=looks[i]
  document.documentElement.style.setProperty('--accent',color)
+ const night={
+  'Steel blue':['#dcecff','#94c5fa'],
+  'Pale jade':['#d3f7e9','#80dfc2'],
+  'Graphite':['#e3e5f1','#a9afc5'],
+  'Ink black':['#faf9f5','#dedad2']
+ }[name]
+ track.style.setProperty('--look-tint',night[0])
+ track.style.setProperty('--look-ink',night[1])
  get('tone').textContent=name.toUpperCase();get('caption').textContent=note
  fabric.innerHTML='<img alt="'+name+tr(' 소재 확대')+'" src="'+photo(d)+'">'
  ;[...get('steps').children].forEach((b,k)=>b.setAttribute('aria-current',String(k===i)))
