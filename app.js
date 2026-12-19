@@ -857,7 +857,7 @@ if(document.body){
  }
  function move(e){
   if(!enabled.matches)return
-  if(e.pointerType!=='mouse'||e.buttons||e.target.closest('#work,#styling,dialog,input,select')){if(live)reset();return}
+  if(e.pointerType!=='mouse'||e.buttons||e.target.closest('#styling,dialog,input,select')){if(live)reset();return}
   tx=e.clientX;ty=e.clientY
   if(!live){x=tx;y=ty;live=true;halo.classList.add('visible')}
   halo.classList.toggle('over',!!e.target.closest('button,a,summary'))
@@ -874,7 +874,7 @@ if(document.body){
  }
  document.addEventListener('pointermove',move,{passive:true})
  document.addEventListener('pointerdown',e=>{
-  if(!enabled.matches||e.pointerType!=='mouse'||e.button!==0||e.target.closest('#work,#styling,dialog,input,select'))return
+  if(!enabled.matches||e.pointerType!=='mouse'||e.button!==0||e.target.closest('#styling,dialog,input,select'))return
   reset()
   if(!halo.animate)return
   const pulse=document.createElement('div')
