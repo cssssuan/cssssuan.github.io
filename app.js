@@ -424,9 +424,9 @@ const translations={
   "An ivory scarf brings light to the face above a charcoal coat and a glimpse of checks.",
   "Une écharpe ivoire éclaire le visage au-dessus du manteau anthracite et de la jupe à carreaux."
  ],
- "2026년 로에일 판매표에서 품목별로 집계했습니다. 진열 전후를 따로 기록하지 않아 코디에 따른 판매 증가분은 알 수 없습니다.": [
-  "I styled these displays in 2026. Colour shares reflect units sold during each period. Without before-and-after counts, the sales effect of styling cannot be isolated.",
-  "J’ai réalisé ces présentations en 2026. Les parts par couleur reposent sur les ventes de chaque période. Sans relevés avant et après, l’effet du stylisme reste inconnu."
+ "2026년 로에일 판매표에서 품목별로 집계했습니다.": [
+  "Units sold by item, from LOEIL’s 2026 sales records.",
+  "Quantités vendues par article selon les relevés de ventes LOEIL de 2026."
  ],
  "로에일 매장별 월 매출 집계 · 입구 진열 사례와는 기간이 다릅니다.": [
   "Source · LOEIL monthly store totals. The entrance displays cover a separate period.",
