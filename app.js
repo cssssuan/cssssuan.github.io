@@ -39,14 +39,6 @@ const translations={
   "I manage a showroom.",
   "Je dirige un showroom."
  ],
- "옷을 만드는 과정에서 배운 것을": [
-  "I draw on my fashion design training",
-  "Ma formation en stylisme me guide"
- ],
- "고객이 옷을 고르는 순간에 씁니다.": [
-  "to help people choose what to wear.",
-  "pour conseiller chaque client."
- ],
  "전체 작업 보기 ↘": [
   "Explore work ↘",
   "Voir les projets ↘"
@@ -63,45 +55,9 @@ const translations={
   "Scroll or drag sideways",
   "Défilez ou faites glisser"
  ],
- "전통 군복을 재해석한 졸업 컬렉션, 로코코 양식에서 출발한 패션 아트, 직접 기획한 브랜드의 로고와 온라인 스토어를 소개합니다.": [
-  "My work spans a graduation collection inspired by traditional military dress, Rococo fashion art and a brand identity and store I designed.",
-  "Ma collection de fin d’études revisite les tenues militaires traditionnelles. Mes autres projets explorent le rococo et la création d’une marque et de sa boutique en ligne."
- ],
- "직접 엮은 와이어 니팅과 네 착장의 소재 보기 ↗": [
-  "See my wire knitting and fabrics for four looks ↗",
-  "Maille métallique et tissus des quatre tenues ↗"
- ],
- "제가 맡은 로에일 쇼룸의 입구 코디입니다. 검은 프레임 안에서 옷이 어떻게 보이는지 살피고, 진열한 색상이 실제 판매에서 차지한 비중을 비교했습니다.": [
-  "I styled the entrance at LOEIL, looking at how each outfit read inside the black frame and comparing the colours on display with units sold.",
-  "Chez LOEIL, j’ai composé les silhouettes de l’entrée en tenant compte du cadre noir, puis comparé les couleurs exposées aux ventes."
- ],
- "시선을 모으는 빨강": [
-  "Red draws the eye",
-  "Le rouge attire le regard"
- ],
- "선명한 레드 블루종 아래로 아이보리 도트 스커트를 내리고, 목선에도 밝은 색을 반복했습니다.": [
-  "I paired a vivid red jacket with an ivory dotted skirt and repeated the light tone at the neck.",
-  "Une jupe ivoire à pois équilibre le blouson rouge vif. Le col reprend cette note claire."
- ],
- "9월 하이넥 코튼 블루종 판매 5점 중 레드 4점": [
-  "4 of 5 high-neck cotton jackets sold in September were red.",
-  "En septembre, 4 des 5 blousons en coton à col montant vendus étaient rouges."
- ],
- "레드 판매 수량은 다크 네이비의 4배였습니다. 반면 함께 진열한 도트 스커트는 아이보리와 블랙의 판매 비중이 50%씩이었습니다.": [
-  "Red outsold dark navy four to one. Ivory and black each accounted for half of the dotted skirts sold.",
-  "Le rouge s’est vendu quatre fois plus que le bleu marine. Les jupes à pois se répartissaient à parts égales entre ivoire et noir."
- ],
  "레드 블루종 보기 ↗": [
   "Red jacket ↗",
   "Blouson rouge ↗"
- ],
- "길이 차이로 만든 레이어": [
-  "Layering with length",
-  "Jeu de longueurs"
- ],
- "짧은 더블 트렌치 아래로 흰색 이너를 길게 드러냈습니다. 베이지와 짙은 브라운 사이에서 옷의 경계가 또렷하게 보입니다.": [
-  "A long white layer below a cropped trench separates beige from deep brown.",
-  "Un haut blanc dépasse du trench court et sépare le beige du brun foncé."
  ],
  "26일간 6점": [
   "6 sold in 26 days",
@@ -111,21 +67,9 @@ const translations={
   "6–31 October · Beige trench",
   "6–31 octobre · Trench beige"
  ],
- "한 벌로 보이도록 구성한 세 품목 중 판매 수량을 확인한 제품은 트렌치입니다. 이너와 팬츠가 함께 팔렸는지는 확인할 수 없습니다.": [
-  "Of the three pieces, only trench sales could be verified. Joint purchases were not tracked.",
-  "Seules les ventes du trench ont pu être vérifiées. Les achats groupés restent inconnus."
- ],
  "베이지 트렌치 보기 ↗": [
   "Beige trench ↗",
   "Trench beige ↗"
- ],
- "목선에서 시작하는 겨울 코디": [
-  "Winter at the neckline",
-  "L’hiver autour du cou"
- ],
- "차콜 하프 코트에 아이보리 머플러를 둘러 얼굴 가까이에 밝은 색을 두고, 코트 아래로 체크 패턴을 드러냈습니다.": [
-  "An ivory scarf brings light to the face above a charcoal coat and a glimpse of checks.",
-  "Une écharpe ivoire éclaire le visage au-dessus du manteau anthracite et de la jupe à carreaux."
  ],
  "1주 연장": [
   "1 extra week",
@@ -135,10 +79,6 @@ const translations={
   "Winter display",
   "Durée de la présentation"
  ],
- "아우터·스커트·머플러 판매가 늘었다는 현장 기록을 바탕으로 같은 코디를 한 주 더 유지했습니다. 11월 17일부터 12월 3일까지 세 품목은 전체 색상 합계 10점이 팔렸습니다.": [
-  "After staff observed stronger sales, I kept the look for another week. The three items sold ten units across all colours from 17 November to 3 December.",
-  "L’équipe ayant observé une hausse des ventes, j’ai prolongé la présentation d’une semaine. Du 17 novembre au 3 décembre, dix pièces ont été vendues, tous coloris confondus."
- ],
  "체크 스커트 보기 ↗": [
   "Checked skirt ↗",
   "Jupe à carreaux ↗"
@@ -147,17 +87,9 @@ const translations={
   "Scarf ↗",
   "Écharpe ↗"
  ],
- "2026년 로에일 쇼룸에서 직접 연출한 입구 코디입니다. 비중은 같은 기간 판매표에 나타난 색상별 수량으로 계산했습니다. 변경 전후 판매량을 나눈 기록이 없어 진열에 따른 증가율은 계산하지 않았습니다.": [
-  "I styled these displays in 2026. Colour shares reflect units sold during each period. Without before-and-after counts, the sales effect of styling cannot be isolated.",
-  "J’ai réalisé ces présentations en 2026. Les parts par couleur reposent sur les ventes de chaque période. Sans relevés avant et après, l’effet du stylisme reste inconnu."
- ],
  "로에일 한남 쇼룸 · 매니저 조수안": [
   "LOEIL Hannam · Manager Suan Cho",
   "LOEIL Hannam · Responsable Suan Cho"
- ],
- "제가 매니저로 근무한 한남 쇼룸의 월매출은 3월부터 두 달 연속 올라 5월에 3월의 2.18배를 기록했습니다.": [
-  "Monthly sales at the showroom I managed grew for two consecutive months. May sales reached 2.18 times March sales.",
-  "Les ventes du showroom que je dirigeais ont progressé deux mois de suite. En mai elles atteignaient 2,18 fois celles de mars."
  ],
  "월별 매출 규모": [
   "Monthly sales",
@@ -179,22 +111,6 @@ const translations={
   "May",
   "Mai"
  ],
- "출처 · 로에일 매장별 매출통계. 쇼룸 전체 월 매출을 비교한 수치입니다. 입구 코디 분석과는 집계 시기가 다릅니다.": [
-  "Source · LOEIL monthly store totals. The entrance displays cover a separate period.",
-  "Source · Ventes mensuelles par boutique LOEIL. Les présentations concernent une autre période."
- ],
- "두 쇼룸의 매출 증가분 중 한남점이 차지한 비중은?": [
-  "Hannam’s share of growth across two stores",
-  "Part de Hannam dans la hausse des deux boutiques"
- ],
- "3월과 5월을 비교해 한남점과 성수점의 매출 증가액을 합산하면, 그중 약 64%가 한남점에서 발생했습니다. 두 매장 합산 매출에서 한남점이 차지한 비중도 32.3%에서 44.1%로 11.8%p 올랐습니다.": [
-  "Hannam contributed about 64% of the combined increase at Hannam and Seongsu between March and May. Its share of sales rose 11.8 percentage points, from 32.3% to 44.1%.",
-  "De mars à mai, Hannam représente environ 64 % de la hausse cumulée avec Seongsu. Sa part des ventes passe de 32,3 % à 44,1 %, soit 11,8 points de plus."
- ],
- "고객이 쇼룸을 찾는 과정": [
-  "Finding the showroom",
-  "Trouver le showroom"
- ],
  "프로필 조회": [
   "Profile views",
   "Vues de la fiche"
@@ -206,18 +122,6 @@ const translations={
  "길찾기 요청": [
   "Direction requests",
   "Itinéraires"
- ],
- "2026년 7–11월 한남점 Google 비즈니스 프로필 실적을 전년 같은 기간과 비교했습니다.": [
-  "Hannam Google Business Profile, July–November 2026 versus the same months a year earlier.",
-  "Fiche Google de Hannam, de juillet à novembre 2026, par rapport à la même période un an plus tôt."
- ],
- "상호작용의 86.8%가 길찾기 요청": [
-  "86.8% of interactions were direction requests",
-  "86,8 % des interactions concernent les itinéraires"
- ],
- "길찾기 요청과 웹사이트 클릭을 비교했습니다. 길찾기 수요가 큰 만큼 입구 사진과 골목에서 보이는 간판을 먼저 안내하는 방안을 제안합니다.": [
-  "Given the split between directions and website clicks, I suggested highlighting the entrance and the sign visible from the alley.",
-  "Vu la part des itinéraires par rapport aux clics sur le site, je propose de montrer en priorité l’entrée et l’enseigne visible depuis la ruelle."
  ],
  "길찾기 86.8%": [
   "Directions 86.8%",
@@ -231,33 +135,13 @@ const translations={
   "66 reviews at capture",
   "66 avis lors du relevé"
  ],
- "길찾기 요청은 실제 방문 수와 구분됩니다. 평점과 리뷰 수는 캡처 당시의 누적 기록이며 아래 행사에 따른 변화는 따로 집계하지 않았습니다.": [
-  "Requests do not count visits. The rating and review total are a snapshot. Campaign results were not tracked separately.",
-  "Une demande d’itinéraire ne garantit pas une visite. La note et les avis sont un instantané. L’effet de l’événement reste inconnu."
- ],
- "쇼룸을 나선 뒤에도 이어지는 접점": [
-  "After the showroom visit",
-  "Après la visite"
- ],
  "01　/　행사 기획 · 팸플릿 제작": [
   "01 / Event and leaflet design",
   "01 / Événement et dépliant"
  ],
- "두 개의 QR, 세 가지 언어": [
-  "Two QR codes, three languages",
-  "Deux codes QR, trois langues"
- ],
- "한남점의 오프라인 행사를 기획하고 안내물을 만들었습니다. Google 지도와 카카오 채널로 이동하는 QR 두 개를 나란히 배치했습니다. 한국어·영어·중국어로 각 채널의 참여 방법과 할인 조건을 안내했습니다.": [
-  "I planned the Hannam event and made a leaflet with Google Maps and Kakao QR codes, explaining participation and discounts in Korean, English and Chinese.",
-  "J’ai conçu l’événement de Hannam et créé un dépliant reliant Google Maps et Kakao. Les modalités et remises figuraient en coréen, anglais et chinois."
- ],
  "행사 구성 보기": [
   "Event details",
   "Déroulement"
- ],
- "행사 당시 구매 후 Google 지도에 리뷰나 착장 사진을 공유하면 5%, 카카오 채널 추가 후 쿠폰을 제시하면 5% 할인을 안내했습니다. 채널별 참여 건수와 구매 전환율은 별도 집계가 필요합니다.": [
-  "The leaflet offered 5% for sharing a review or outfit photo on Google Maps after purchase and 5% for presenting a Kakao channel coupon. Participation and conversion by channel were not measured.",
-  "Le dépliant annonçait 5 % pour un avis ou une photo de tenue sur Google Maps après achat et 5 % sur présentation du coupon Kakao. Participation et conversion restent à mesurer."
  ],
  "로에일 스튜디오 카카오 채널 ↗": [
   "LOEIL Studio on Kakao ↗",
@@ -267,53 +151,9 @@ const translations={
   "02 / Research and proposal",
   "02 / Étude et proposition"
  ],
- "귀국 후에도 같은 옷을 찾을 수 있도록": [
-  "Finding the same piece back home",
-  "Retrouver une pièce après le voyage"
- ],
- "귀국 후 온라인 구매가 가능한지 묻는 중화권 고객의 문의를 바탕으로 패션 브랜드 7곳의 샤오홍슈 운영 사례를 조사했습니다. 쇼룸에서 본 상품을 귀국 후에도 찾을 수 있도록 상품 탭을 활용하는 방안을 기획해 제안서로 정리했습니다.": [
-  "Chinese-speaking shoppers asked how to order from home. I reviewed seven fashion brands on Xiaohongshu and proposed using product tabs to reconnect visitors with items they had tried.",
-  "Des clients sinophones souhaitaient commander depuis chez eux. Après avoir étudié sept marques sur Xiaohongshu, j’ai proposé des fiches produits pour retrouver les pièces vues en boutique."
- ],
- "제안과 검증 방법 보기": [
-  "Proposal and measurement",
-  "Proposition et évaluation"
- ],
- "매장 방문 전에는 상품을 탐색하고 방문 후에는 같은 상품을 다시 찾는 흐름입니다. 실행한다면 상품별 조회, 구매 링크 클릭, 재구매를 구분해 효과를 확인할 수 있습니다.": [
-  "Customers could discover items before visiting and find them again afterwards. I would track product views, purchase clicks and repeat orders separately.",
-  "Les clients pourraient découvrir les pièces avant la visite puis les retrouver ensuite. Je suivrais les vues, les clics d’achat et les commandes répétées."
- ],
- "쇼룸에서 맡은 일": [
-  "Showroom responsibilities",
-  "Au showroom"
- ],
  "01　/　운영": [
   "01 / Operations",
   "01 / Gestion"
- ],
- "성수 쇼룸에서 매니저가 자리를 비울 때 매장 운영을 맡았습니다. 이후 한남 쇼룸 매니저로 일했습니다.": [
-  "I covered for the Seongsu manager before managing Hannam.",
-  "J’ai remplacé la responsable de Seongsu pendant ses absences avant de diriger Hannam."
- ],
- "02　/　교육과 협업": [
-  "02 / Training",
-  "02 / Formation"
- ],
- "매주 본사 회의에서 논의한 운영 방향을 성수 쇼룸에 반영하고 신입 직원을 교육했습니다.": [
-  "I applied decisions from weekly head office meetings in Seongsu and trained new staff.",
-  "J’ai appliqué les décisions des réunions hebdomadaires du siège et formé les recrues à Seongsu."
- ],
- "03　/　고객 소통": [
-  "03 / Customer relations",
-  "03 / Relation client"
- ],
- "성수 쇼룸에서 고객을 직접 응대하고 브랜드 SNS에 올릴 콘텐츠를 제작해 게시했습니다.": [
-  "I advised shoppers in Seongsu and produced and published social posts for the brand.",
-  "À Seongsu, j’ai conseillé la clientèle et créé et publié des contenus pour les réseaux sociaux."
- ],
- "페넥에서는 혼자 쇼룸을 지키며 재고를 확인하고 고객을 응대했습니다. 프랑스에서는 바잉부터 검수, 포장까지 주문 한 건이 고객에게 가는 과정을 경험했습니다.": [
-  "I ran Fennec shifts independently, advising customers and checking stock. In France I followed orders from sourcing through inspection and packing.",
-  "Chez Fennec, je gérais seule le showroom, les stocks et le conseil. En France, j’ai suivi les commandes de l’achat au contrôle et à l’emballage."
  ],
  "2025.10 — 현재": [
   "2025.10 — Present",
@@ -323,10 +163,6 @@ const translations={
   "LOEIL · Manager",
   "LOEIL · Responsable"
  ],
- "성수 쇼룸에서 첫 근무를 마치고 2025년 10월 매니저로 재입사했습니다.": [
-  "After my first role in Seongsu, I returned as manager in October 2025.",
-  "Après un premier poste à Seongsu, j’ai rejoint à nouveau LOEIL en octobre 2025 comme responsable."
- ],
  "프랑스 체류": [
   "France",
   "France"
@@ -335,17 +171,9 @@ const translations={
   "Fashion buying",
   "Achats de mode"
  ],
- "현지 셀러와 영어와 프랑스어로 소통하며 제품을 구매하고, 촬영과 주문 내역 관리를 맡았습니다.": [
-  "I sourced products in English and French, photographed them and managed orders.",
-  "J’ai négocié en anglais et en français, photographié les articles et suivi les commandes."
- ],
  "페넥 · 쇼룸 스태프": [
   "Fennec · Showroom staff",
   "Fennec · Vente"
- ],
- "1인 근무로 진열, 재고 관리, 고객 상담과 결제를 담당했습니다.": [
-  "Solo shifts covering display, stock, consultations and payments.",
-  "Gestion autonome des présentations, du stock, du conseil et des paiements."
  ],
  "폴더 · 고객 응대, 결제, 재고 및 진열 관리": [
   "Folder · Service, checkout, stock and display",
@@ -403,17 +231,9 @@ const translations={
   "English",
   "Anglais"
  ],
- "일상적인 주제로 자연스럽게 대화하고 의견을 나눌 수 있습니다.": [
-  "Comfortable discussing everyday topics and exchanging opinions.",
-  "Conversations courantes et échanges d’opinions."
- ],
  "프랑스어": [
   "French",
   "Français"
- ],
- "프랑스에서 7개월간 생활하며 익힌 표현으로 쇼핑이나 길 찾기 등 일상에서 간단한 대화를 할 수 있습니다.": [
-  "Basic everyday conversation, including shopping and directions, after seven months in France.",
-  "Échanges simples pour les achats et les itinéraires après sept mois en France."
  ],
  "특선 3건 · 입선 2건": [
   "3 special mentions · 2 selections",
@@ -458,22 +278,6 @@ const translations={
  "2020.06 브랜딩　/　2020.12 웹 디자인": [
   "2020.06 Branding / 2020.12 Web design",
   "2020.06 Identité / 2020.12 Site"
- ],
- "철릭의 허리선에서 출발해 푸른 원단 위로 긴 레이스를 겹쳤습니다.": [
-  "Long lace falls over blue cloth from a waist inspired by the traditional cheollik.",
-  "Une longue dentelle couvre le tissu bleu à partir de la taille inspirée du cheollik traditionnel."
- ],
- "얇은 겉감 너머로 안쪽 실루엣이 드러납니다. 옷과 모자의 넓은 선을 나란히 놓았습니다.": [
-  "A sheer shell traces the silhouette beneath. The garment echoes the wide brim.",
-  "La silhouette transparaît sous le voile. Les lignes du vêtement répondent au bord du chapeau."
- ],
- "허리에서 갈라지는 겹과 짧은 상의를 조합해 철릭의 비례를 바꿨습니다.": [
-  "A cropped top and split layers at the waist change the proportions of the cheollik.",
-  "Le haut court et les pans séparés à la taille changent les proportions du cheollik."
- ],
- "쇄자갑의 고리를 와이어 니팅으로 풀어냈습니다. 검은 원단 위로 금속의 결이 보입니다.": [
-  "I knitted wire into loops inspired by chain mail, set against black fabric.",
-  "Sur le tissu noir, les boucles de fil métallique tricoté évoquent une cotte de mailles."
  ],
  "오른쪽 사선": [
   "Front right",
@@ -607,20 +411,10 @@ const translations={
   "Charcoal coat and checked skirt",
   "Manteau anthracite et jupe à carreaux"
  ],
- "로에일 한남 쇼룸 매니저 조수안입니다.": [
-  "I’m Suan Cho, showroom manager at LOEIL Hannam.",
-  "Je m’appelle Suan Cho et je dirige le showroom LOEIL à Hannam."
- ],
- "패션디자인을 공부하며 익힌 색과 소재의 조합으로 입구를 연출합니다. 고객이 고른 색상은 판매 기록에서 확인하고, 매장에서 반복되는 질문은 다음 안내물을 기획할 때 활용합니다.": [
-  "My design training shapes how I style the entrance. I check which colours shoppers choose and use their questions to plan what to show them next.",
-  "Ma formation en stylisme guide mes compositions à l’entrée. J’observe les couleurs choisies et je pars des questions de la clientèle pour préparer les prochains supports."
- ],
  "이력서 내려받기 ↓": [
   "Résumé in Korean ↓",
   "CV en coréen ↓"
- ]
-}
-Object.assign(translations,{
+ ],
  "한눈에 보기": [
   "Overview",
   "Aperçu"
@@ -649,55 +443,223 @@ Object.assign(translations,{
   "Native Korean · Conversational English · Basic French",
   "Coréen natif · Anglais courant du quotidien · Français élémentaire"
  ],
- "한남 쇼룸에서 입구 코디와 고객 행사를 기획했습니다. 매출과 리뷰는 지점 전체의 기록입니다.": [
-  "I styled the entrance and planned an event at Hannam. Sales and reviews cover the entire showroom.",
-  "J’ai composé les tenues de l’entrée et conçu un événement à Hannam. Les ventes et les avis concernent tout le showroom."
+ "로에일 한남 쇼룸에서": [
+  "I manage LOEIL Hannam",
+  "Je dirige le showroom LOEIL à Hannam"
  ],
- "입구에 진열한 색이 실제로 선택됐을까?": [
-  "Which colours did shoppers choose?",
-  "Quelles couleurs ont séduit la clientèle ?"
+ "매장 운영과 입구 코디를 맡고 있습니다.": [
+  "and style the entrance.",
+  "et compose les tenues de l’entrée."
  ],
- "9월 판매표에서 블루종 5점 중 4점이 레드였지만, 함께 진열한 스커트는 두 색상이 반씩 팔렸습니다.": [
-  "Four of five jackets sold in September were red. The skirt sold equally in both colours.",
-  "Quatre blousons sur cinq vendus en septembre étaient rouges. Les deux coloris de la jupe étaient à égalité."
+ "네 벌의 옷에 쓴 원단과 와이어 니팅 ↗": [
+  "See my wire knitting and fabrics for four looks ↗",
+  "Maille métallique et tissus des quatre tenues ↗"
  ],
- "외국인 고객도 행사에 참여할 수 있도록": [
-  "Making the event accessible to visitors",
-  "Rendre l’événement accessible aux visiteurs"
+ "제가 맡은 로에일 쇼룸 입구 코디 세 가지입니다.": [
+  "I styled the entrance at LOEIL, looking at how each outfit read inside the black frame and comparing the colours on display with units sold.",
+  "Chez LOEIL, j’ai composé les silhouettes de l’entrée en tenant compte du cadre noir, puis comparé les couleurs exposées aux ventes."
  ],
- "Google 지도와 카카오 채널 참여 방법을 한국어·영어·중국어로 정리하고 QR 두 개를 한 장에 담았습니다.": [
-  "I designed a leaflet with two QR codes and instructions in Korean, English and Chinese.",
-  "J’ai réuni deux codes QR et les consignes en coréen, anglais et chinois sur un dépliant."
+ "레드 블루종과 도트 스커트": [
+  "Red draws the eye",
+  "Le rouge attire le regard"
  ],
- "귀국 후에도 매장에서 본 옷을 찾을 수 있을까?": [
-  "Finding a piece after the trip",
-  "Retrouver un article après le voyage"
+ "빨간 블루종이 먼저 눈에 들어오게 스커트와 목선은 아이보리로 맞췄습니다.": [
+  "I paired a vivid red jacket with an ivory dotted skirt and repeated the light tone at the neck.",
+  "Une jupe ivoire à pois équilibre le blouson rouge vif. Le col reprend cette note claire."
  ],
- "중화권 고객의 문의에서 출발해 브랜드 7곳을 조사하고 샤오홍슈 상품 탭 활용을 제안했습니다.": [
-  "Questions from Chinese-speaking clients led me to study seven brands and propose Xiaohongshu product tabs.",
-  "Après les questions de clients sinophones, j’ai étudié sept marques et proposé les fiches produits sur Xiaohongshu."
+ "9월에 팔린 하이넥 코튼 블루종 5점 중 4점이 레드였습니다.": [
+  "4 of 5 high-neck cotton jackets sold in September were red.",
+  "En septembre, 4 des 5 blousons en coton à col montant vendus étaient rouges."
  ],
- "본사 회의에서 신입 교육까지": [
-  "From head office to staff training",
-  "Du siège à la formation en boutique"
+ "같이 진열한 도트 스커트는 아이보리와 블랙이 반씩 팔렸습니다.": [
+  "Red outsold dark navy four to one. Ivory and black each accounted for half of the dotted skirts sold.",
+  "Le rouge s’est vendu quatre fois plus que le bleu marine. Les jupes à pois se répartissaient à parts égales entre ivoire et noir."
  ],
- "성수점에서 매니저 부재 시 운영을 맡고 매주 본사에서 논의한 내용을 매장에 반영했습니다.": [
-  "I covered manager absences in Seongsu and applied decisions from weekly head office meetings.",
-  "À Seongsu, j’ai assuré les remplacements et appliqué les décisions des réunions hebdomadaires du siège."
+ "크롭 트렌치와 브라운 팬츠": [
+  "Layering with length",
+  "Jeu de longueurs"
  ],
- "방문 직전 고객에게 필요한 정보는?": [
-  "What helps visitors find us?",
-  "Comment guider la clientèle ?"
+ "짧은 트렌치 밑으로 흰 이너가 보이게 했습니다. 베이지와 짙은 갈색 사이에 흰색이 한 줄 들어갑니다.": [
+  "A long white layer below a cropped trench separates beige from deep brown.",
+  "Un haut blanc dépasse du trench court et sépare le beige du brun foncé."
  ],
- "길찾기 요청이 상호작용의 86.8%여서, 골목에서 보이는 간판과 입구 사진을 먼저 보여주는 방안을 제안합니다.": [
-  "With 86.8% of interactions requesting directions, I recommend showing the street sign and entrance first.",
-  "Les itinéraires représentent 86,8 % des interactions. Je recommande de montrer en premier l’enseigne et l’entrée."
+ "판매 기록은 트렌치만 남아 있습니다.": [
+  "Of the three pieces, only trench sales could be verified. Joint purchases were not tracked.",
+  "Seules les ventes du trench ont pu être vérifiées. Les achats groupés restent inconnus."
  ],
- "자세히 보기 ↘": [
-  "View details ↘",
-  "Voir le détail ↘"
+ "차콜 코트와 체크 스커트": [
+  "Winter at the neckline",
+  "L’hiver autour du cou"
+ ],
+ "아이보리 머플러를 목에 두르고 코트 밑으로 체크가 보이게 했습니다.": [
+  "An ivory scarf brings light to the face above a charcoal coat and a glimpse of checks.",
+  "Une écharpe ivoire éclaire le visage au-dessus du manteau anthracite et de la jupe à carreaux."
+ ],
+ "매장에서 세 품목의 판매가 늘어 같은 코디를 한 주 더 뒀습니다. 11월 17일부터 12월 3일까지 색상을 합쳐 총 10점이 팔렸습니다.": [
+  "After staff observed stronger sales, I kept the look for another week. The three items sold ten units across all colours from 17 November to 3 December.",
+  "L’équipe ayant observé une hausse des ventes, j’ai prolongé la présentation d’une semaine. Du 17 novembre au 3 décembre, dix pièces ont été vendues, tous coloris confondus."
+ ],
+ "2026년 로에일 판매표에서 품목별로 집계했습니다. 진열 전후를 따로 기록하지 않아 코디에 따른 판매 증가분은 알 수 없습니다.": [
+  "I styled these displays in 2026. Colour shares reflect units sold during each period. Without before-and-after counts, the sales effect of styling cannot be isolated.",
+  "J’ai réalisé ces présentations en 2026. Les parts par couleur reposent sur les ventes de chaque période. Sans relevés avant et après, l’effet du stylisme reste inconnu."
+ ],
+ "5월 한남점 매출은 3월의 2.18배였습니다.": [
+  "Monthly sales at the showroom I managed grew for two consecutive months. May sales reached 2.18 times March sales.",
+  "Les ventes du showroom que je dirigeais ont progressé deux mois de suite. En mai elles atteignaient 2,18 fois celles de mars."
+ ],
+ "로에일 매장별 월 매출 집계 · 입구 진열 사례와는 기간이 다릅니다.": [
+  "Source · LOEIL monthly store totals. The entrance displays cover a separate period.",
+  "Source · Ventes mensuelles par boutique LOEIL. Les présentations concernent une autre période."
+ ],
+ "한남점과 성수점 매출 비교": [
+  "Hannam’s share of growth across two stores",
+  "Part de Hannam dans la hausse des deux boutiques"
+ ],
+ "3월에서 5월 사이 두 지점의 매출 증가분 중 한남점 몫입니다. 두 지점 전체 매출에서 한남점 비중은 32.3%에서 44.1%로 올랐습니다.": [
+  "Hannam contributed about 64% of the combined increase at Hannam and Seongsu between March and May. Its share of sales rose 11.8 percentage points, from 32.3% to 44.1%.",
+  "De mars à mai, Hannam représente environ 64 % de la hausse cumulée avec Seongsu. Sa part des ventes passe de 32,3 % à 44,1 %, soit 11,8 points de plus."
+ ],
+ "구글 지도에서 한남점을 찾은 고객들": [
+  "Finding the showroom",
+  "Trouver le showroom"
+ ],
+ "한남점 Google 비즈니스 프로필 · 2026년 7–11월, 전년 동기 대비": [
+  "Hannam Google Business Profile, July–November 2026 versus the same months a year earlier.",
+  "Fiche Google de Hannam, de juillet à novembre 2026, par rapport à la même période un an plus tôt."
+ ],
+ "가장 많이 누른 버튼은 길찾기였습니다.": [
+  "86.8% of interactions were direction requests",
+  "86,8 % des interactions concernent les itinéraires"
+ ],
+ "매장 사진을 다시 고른다면 골목에서 보이는 간판과 출입구를 첫 두 장에 넣겠습니다.": [
+  "I would lead with two photos showing the sign from the alley and the entrance.",
+  "Je choisirais deux premières photos montrant l’enseigne depuis la ruelle et l’entrée."
+ ],
+ "길찾기 요청은 실제 방문 수와 다릅니다. 행사 전후의 평점 변화는 따로 집계하지 않았습니다.": [
+  "Requests do not count visits. The rating and review total are a snapshot. Campaign results were not tracked separately.",
+  "Une demande d’itinéraire ne garantit pas une visite. La note et les avis sont un instantané. L’effet de l’événement reste inconnu."
+ ],
+ "한남점 행사와 샤오홍슈 제안": [
+  "After the showroom visit",
+  "Après la visite"
+ ],
+ "한남점 행사 안내지": [
+  "Two QR codes, three languages",
+  "Deux codes QR, trois langues"
+ ],
+ "한 장에 구글 지도와 카카오 채널 QR 코드를 나란히 넣었습니다. 각 코드 옆에는 참여 방법과 할인 조건을 한국어, 영어, 중국어로 적었습니다.": [
+  "I planned the Hannam event and made a leaflet with Google Maps and Kakao QR codes, explaining participation and discounts in Korean, English and Chinese.",
+  "J’ai conçu l’événement de Hannam et créé un dépliant reliant Google Maps et Kakao. Les modalités et remises figuraient en coréen, anglais et chinois."
+ ],
+ "구매 후 구글 지도에 리뷰나 착장 사진을 올리면 5%, 카카오 채널을 추가하고 쿠폰을 보여주면 5% 할인하는 행사였습니다. 채널별 참여 수는 따로 집계하지 않았습니다.": [
+  "The leaflet offered 5% for sharing a review or outfit photo on Google Maps after purchase and 5% for presenting a Kakao channel coupon. Participation and conversion by channel were not measured.",
+  "Le dépliant annonçait 5 % pour un avis ou une photo de tenue sur Google Maps après achat et 5 % sur présentation du coupon Kakao. Participation et conversion restent à mesurer."
+ ],
+ "샤오홍슈 상품 탭 활용안": [
+  "Finding the same piece back home",
+  "Retrouver une pièce après le voyage"
+ ],
+ "중화권 고객들이 귀국한 뒤에도 온라인으로 살 수 있는지 물어봤습니다. 패션 브랜드 7곳이 샤오홍슈를 어떻게 쓰는지 조사하고, 매장에서 본 옷을 상품 탭에서 다시 찾을 수 있게 하자고 제안했습니다.": [
+  "Chinese-speaking shoppers asked how to order from home. I reviewed seven fashion brands on Xiaohongshu and proposed using product tabs to reconnect visitors with items they had tried.",
+  "Des clients sinophones souhaitaient commander depuis chez eux. Après avoir étudié sept marques sur Xiaohongshu, j’ai proposé des fiches produits pour retrouver les pièces vues en boutique."
+ ],
+ "효과를 확인하려면": [
+  "Proposal and measurement",
+  "Proposition et évaluation"
+ ],
+ "실행한다면 상품 조회 수, 구매 링크 클릭 수, 재구매 건수를 따로 비교할 수 있습니다.": [
+  "Customers could discover items before visiting and find them again afterwards. I would track product views, purchase clicks and repeat orders separately.",
+  "Les clients pourraient découvrir les pièces avant la visite puis les retrouver ensuite. Je suivrais les vues, les clics d’achat et les commandes répétées."
+ ],
+ "성수 쇼룸 근무": [
+  "Seongsu showroom",
+  "Showroom de Seongsu"
+ ],
+ "매니저가 자리를 비운 날에는 제가 매장 운영을 맡았습니다.": [
+  "I ran the store when the manager was away.",
+  "Je gérais la boutique en l’absence du responsable."
+ ],
+ "02　/　신입 교육": [
+  "02 / Training",
+  "02 / Formation"
+ ],
+ "매주 본사 회의에서 정한 내용을 매장에 적용하고 신입 직원에게 업무를 가르쳤습니다.": [
+  "I applied decisions from weekly head office meetings in Seongsu and trained new staff.",
+  "J’ai appliqué les décisions des réunions hebdomadaires du siège et formé les recrues à Seongsu."
+ ],
+ "03　/　고객 응대와 SNS": [
+  "03 / Customer relations",
+  "03 / Relation client"
+ ],
+ "매장에서 고객을 응대하고 브랜드 SNS에 올릴 콘텐츠도 직접 만들어 게시했습니다.": [
+  "I advised shoppers in Seongsu and produced and published social posts for the brand.",
+  "À Seongsu, j’ai conseillé la clientèle et créé et publié des contenus pour les réseaux sociaux."
+ ],
+ "성수점에서 일한 뒤 2025년 10월 매니저로 다시 입사했습니다.": [
+  "After my first role in Seongsu, I returned as manager in October 2025.",
+  "Après un premier poste à Seongsu, j’ai rejoint à nouveau LOEIL en octobre 2025 comme responsable."
+ ],
+ "영어와 프랑스어로 현지 판매자와 소통하며 상품을 구매했습니다. 촬영, 검수, 포장과 주문 관리도 맡았습니다.": [
+  "I sourced products in English and French, photographed them and managed orders.",
+  "J’ai négocié en anglais et en français, photographié les articles et suivi les commandes."
+ ],
+ "혼자 근무하며 진열과 재고 관리, 고객 상담, 결제를 맡았습니다.": [
+  "Solo shifts covering display, stock, consultations and payments.",
+  "Gestion autonome des présentations, du stock, du conseil et des paiements."
+ ],
+ "일상 회화": [
+  "Comfortable discussing everyday topics and exchanging opinions.",
+  "Conversations courantes et échanges d’opinions."
+ ],
+ "기초 회화 · 프랑스 거주 7개월": [
+  "Basic everyday conversation, including shopping and directions, after seven months in France.",
+  "Échanges simples pour les achats et les itinéraires après sept mois en France."
+ ],
+ "철릭의 허리선을 살리고 파란 원단 위에 긴 레이스를 덧댔습니다.": [
+  "Long lace falls over blue cloth from a waist inspired by the traditional cheollik.",
+  "Une longue dentelle couvre le tissu bleu à partir de la taille inspirée du cheollik traditionnel."
+ ],
+ "안에 입은 옷의 윤곽이 비치도록 얇은 겉감을 썼습니다.": [
+  "A sheer shell traces the silhouette beneath. The garment echoes the wide brim.",
+  "La silhouette transparaît sous le voile. Les lignes du vêtement répondent au bord du chapeau."
+ ],
+ "상의는 짧게 만들고 허리 아래는 여러 겹으로 나눴습니다.": [
+  "A cropped top and split layers at the waist change the proportions of the cheollik.",
+  "Le haut court et les pans séparés à la taille changent les proportions du cheollik."
+ ],
+ "쇄자갑의 고리를 표현하려고 와이어를 직접 엮어 검은 원단에 올렸습니다.": [
+  "I knitted wire into loops inspired by chain mail, set against black fabric.",
+  "Sur le tissu noir, les boucles de fil métallique tricoté évoquent une cotte de mailles."
+ ],
+ "조수안 · 쇼룸 매니저": [
+  "Suan Cho · Showroom manager",
+  "Suan Cho · Responsable de showroom"
+ ],
+ "패션디자인을 전공했습니다. 페넥 쇼룸에서 일한 뒤 프랑스에 7개월 머물며 옷을 바잉했습니다. 로에일에서는 성수점을 거쳐 한남점에서 일하고 있습니다.": [
+  "I studied fashion design and worked at Fennec. I spent seven months in France, where I sourced clothing, then joined LOEIL in Seongsu. I now manage Hannam.",
+  "Après des études de stylisme et un poste chez Fennec, j’ai passé sept mois en France où j’ai travaillé dans les achats de mode. Chez LOEIL, j’ai commencé à Seongsu et je dirige aujourd’hui le showroom de Hannam."
+ ],
+ "입구 코디 세 가지와 품목별 판매량": [
+  "Three displays and sales by item",
+  "Trois tenues et ventes par article"
+ ],
+ "한남점 행사 기획과 3개 국어 안내지": [
+  "Hannam event and trilingual leaflet",
+  "Événement à Hannam et dépliant trilingue"
+ ],
+ "패션 브랜드 7곳의 샤오홍슈 운영 조사": [
+  "Seven fashion brands on Xiaohongshu",
+  "Sept marques sur Xiaohongshu"
+ ],
+ "성수점 운영과 신입 교육": [
+  "Seongsu operations and staff training",
+  "Gestion et formation à Seongsu"
+ ],
+ "구글 지도 길찾기 요청 분석": [
+  "Direction requests on Google Maps",
+  "Itinéraires sur Google Maps"
  ]
-})
+}
 const chooser=document.getElementById('locale')
 const language=typeof location==='undefined'?'ko':new URLSearchParams(location.search).get('lang')||'ko'
 const column=['en','fr'].indexOf(language)
@@ -731,10 +693,10 @@ const projects=[
 ['Illusion City',tr('브랜딩 · 웹 디자인'),[14,16,18,19,21],210,-1,-28,tr('2020.06 브랜딩　/　2020.12 웹 디자인')]]
 const get=id=>document.getElementById(id),viewer=get('viewer'),photo=id=>'images/suan'+id+'.jpg'
 const looks=[
-[27,29,278,-87,-8,'#47698a','Steel blue',tr('철릭의 허리선에서 출발해 푸른 원단 위로 긴 레이스를 겹쳤습니다.')],
-[32,33,262,-27,-11,'#426961','Pale jade',tr('얇은 겉감 너머로 안쪽 실루엣이 드러납니다. 옷과 모자의 넓은 선을 나란히 놓았습니다.')],
-[36,37,263,-26,-10,'#535965','Graphite',tr('허리에서 갈라지는 겹과 짧은 상의를 조합해 철릭의 비례를 바꿨습니다.')],
-[40,41,263,-26,-10,'#242328','Ink black',tr('쇄자갑의 고리를 와이어 니팅으로 풀어냈습니다. 검은 원단 위로 금속의 결이 보입니다.')]]
+[27,29,278,-87,-8,'#47698a','Steel blue',tr('철릭의 허리선을 살리고 파란 원단 위에 긴 레이스를 덧댔습니다.')],
+[32,33,262,-27,-11,'#426961','Pale jade',tr('안에 입은 옷의 윤곽이 비치도록 얇은 겉감을 썼습니다.')],
+[36,37,263,-26,-10,'#535965','Graphite',tr('상의는 짧게 만들고 허리 아래는 여러 겹으로 나눴습니다.')],
+[40,41,263,-26,-10,'#242328','Ink black',tr('쇄자갑의 고리를 표현하려고 와이어를 직접 엮어 검은 원단에 올렸습니다.')]]
 const reduce=matchMedia('(prefers-reduced-motion: reduce)'), track=get('runway'),frame=get('portrait'),fabric=get('fabric')
 let index=-1,queued=false,angle=0
 const reel=frame.firstElementChild,slider=get('view'),turnNames=[tr('정면'),tr('오른쪽 사선'),tr('오른쪽 옆면'),tr('오른쪽 뒷면'),tr('뒷면'),tr('왼쪽 뒷면'),tr('왼쪽 옆면'),tr('왼쪽 사선')]
@@ -897,7 +859,7 @@ if(typeof document.querySelectorAll==='function'&&document.body){
  })
  const nav=[...document.querySelectorAll('header nav a')]
  const timeline=[...document.querySelectorAll('#experience .row')]
- const panels=[...document.querySelectorAll('.numbers>a,.study details,#gallery button,.vmd-grid figure,.cases>div,#experience .row')]
+ const panels=[...document.querySelectorAll('.numbers>a,.study .case-row,#gallery button,.vmd-grid figure,.cases>div,#experience .row')]
  if('IntersectionObserver' in window){
   const reveal=new IntersectionObserver(entries=>{
    for(const item of entries)if(item.isIntersecting){
