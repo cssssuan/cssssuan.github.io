@@ -861,7 +861,7 @@ if(document.body){
   tx=e.clientX;ty=e.clientY
   if(!live){x=tx;y=ty;live=true;halo.classList.add('visible')}
   halo.classList.toggle('over',!!e.target.closest('button,a,summary'))
-  const next=e.target.closest('.crop,#fabric')
+  const next=e.target.closest('#fabric')
   if(next!==target){
    release()
    if(next){
@@ -892,3 +892,12 @@ if(document.body){
  for(const event of ['scroll','blur','resize'])window.addEventListener(event,reset,{passive:true})
  enabled.addEventListener('change',reset)
 })()
+
+// Keep the current language across file and web navigation.
+if(column>=0){
+ for(const link of document.querySelectorAll('#work a[href]')){
+  const dest=new URL(link.href)
+  dest.searchParams.set('lang',language)
+  link.href=dest.href
+ }
+}
