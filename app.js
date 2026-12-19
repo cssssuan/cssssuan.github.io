@@ -620,6 +620,84 @@ const translations={
   "CV en coréen ↓"
  ]
 }
+Object.assign(translations,{
+ "한눈에 보기": [
+  "Overview",
+  "Aperçu"
+ ],
+ "이력서 PDF ↓": [
+  "CV · KO ↓",
+  "CV · KO ↓"
+ ],
+ "패션디자인 전공 · 쇼룸 매니저": [
+  "Fashion design · Showroom manager",
+  "Stylisme · Direction de showroom"
+ ],
+ "한눈에 보기 ↘": [
+  "Overview ↘",
+  "Aperçu ↘"
+ ],
+ "한남점 매출 · 2026년 3월 대비 5월": [
+  "Hannam sales · May vs March 2026",
+  "Ventes à Hannam · mai vs mars 2026"
+ ],
+ "한남점 Google 평점 · 기록 당시 리뷰 66개": [
+  "Google rating · 66 reviews at capture",
+  "Note Google · 66 avis au relevé"
+ ],
+ "한국어 모국어 · 영어 회화 · 프랑스어 기초": [
+  "Native Korean · Conversational English · Basic French",
+  "Coréen natif · Anglais courant du quotidien · Français élémentaire"
+ ],
+ "한남 쇼룸에서 입구 코디와 고객 행사를 기획했습니다. 매출과 리뷰는 지점 전체의 기록입니다.": [
+  "I styled the entrance and planned an event at Hannam. Sales and reviews cover the entire showroom.",
+  "J’ai composé les tenues de l’entrée et conçu un événement à Hannam. Les ventes et les avis concernent tout le showroom."
+ ],
+ "입구에 진열한 색이 실제로 선택됐을까?": [
+  "Which colours did shoppers choose?",
+  "Quelles couleurs ont séduit la clientèle ?"
+ ],
+ "9월 판매표에서 블루종 5점 중 4점이 레드였지만, 함께 진열한 스커트는 두 색상이 반씩 팔렸습니다.": [
+  "Four of five jackets sold in September were red. The skirt sold equally in both colours.",
+  "Quatre blousons sur cinq vendus en septembre étaient rouges. Les deux coloris de la jupe étaient à égalité."
+ ],
+ "외국인 고객도 행사에 참여할 수 있도록": [
+  "Making the event accessible to visitors",
+  "Rendre l’événement accessible aux visiteurs"
+ ],
+ "Google 지도와 카카오 채널 참여 방법을 한국어·영어·중국어로 정리하고 QR 두 개를 한 장에 담았습니다.": [
+  "I designed a leaflet with two QR codes and instructions in Korean, English and Chinese.",
+  "J’ai réuni deux codes QR et les consignes en coréen, anglais et chinois sur un dépliant."
+ ],
+ "귀국 후에도 매장에서 본 옷을 찾을 수 있을까?": [
+  "Finding a piece after the trip",
+  "Retrouver un article après le voyage"
+ ],
+ "중화권 고객의 문의에서 출발해 브랜드 7곳을 조사하고 샤오홍슈 상품 탭 활용을 제안했습니다.": [
+  "Questions from Chinese-speaking clients led me to study seven brands and propose Xiaohongshu product tabs.",
+  "Après les questions de clients sinophones, j’ai étudié sept marques et proposé les fiches produits sur Xiaohongshu."
+ ],
+ "본사 회의에서 신입 교육까지": [
+  "From head office to staff training",
+  "Du siège à la formation en boutique"
+ ],
+ "성수점에서 매니저 부재 시 운영을 맡고 매주 본사에서 논의한 내용을 매장에 반영했습니다.": [
+  "I covered manager absences in Seongsu and applied decisions from weekly head office meetings.",
+  "À Seongsu, j’ai assuré les remplacements et appliqué les décisions des réunions hebdomadaires du siège."
+ ],
+ "방문 직전 고객에게 필요한 정보는?": [
+  "What helps visitors find us?",
+  "Comment guider la clientèle ?"
+ ],
+ "길찾기 요청이 상호작용의 86.8%여서, 골목에서 보이는 간판과 입구 사진을 먼저 보여주는 방안을 제안합니다.": [
+  "With 86.8% of interactions requesting directions, I recommend showing the street sign and entrance first.",
+  "Les itinéraires représentent 86,8 % des interactions. Je recommande de montrer en premier l’enseigne et l’entrée."
+ ],
+ "자세히 보기 ↘": [
+  "View details ↘",
+  "Voir le détail ↘"
+ ]
+})
 const chooser=document.getElementById('locale')
 const language=typeof location==='undefined'?'ko':new URLSearchParams(location.search).get('lang')||'ko'
 const column=['en','fr'].indexOf(language)
@@ -628,6 +706,10 @@ chooser.value=column<0?'ko':language
 chooser.onchange=()=>{
  const url=new URL(location.href)
  url.searchParams.set('lang',chooser.value)
+ const sections=[...document.querySelectorAll('main [id]')].filter(s=>s.matches('section,article,.discovery,.roles,.cases>div'))
+ const current=sections.filter(s=>s.getBoundingClientRect().top<=innerHeight*.34).pop()
+ if(current)url.hash=current.id
+ else url.hash=''
  location.assign(url.href)
 }
 if(column>=0){
@@ -659,11 +741,12 @@ const reel=frame.firstElementChild,slider=get('view'),turnNames=[tr('정면'),tr
 const shots=turnNames.map((name,n)=>{
  const img=n?new Image():reel.firstElementChild
  img.alt='Steel blue · '+name
- if(n){img.src=photo(101+n);reel.append(img)}
+ if(n){img.decoding='async';reel.append(img)}
  return img
 })
 function setAngle(n){
  angle=n
+ if(n&&!shots[n].src)shots[n].src=photo(101+n)
  slider.value=String(n)
  get('angleName').textContent=turnNames[n]
  slider.setAttribute('aria-valuetext',turnNames[n])
@@ -693,7 +776,7 @@ slider.oninput=()=>setAngle(Number(slider.value))
 looks.forEach(([id,d,w,x,y],i)=>{
  let img=i?new Image():frame.firstElementChild
  img.style.cssText='--w:'+w+'%;--x:'+x+'%;--y:'+y+'%'
- if(i){img.alt=tr('March of Warriors 착장 ')+(i+1);img.src=photo(id);frame.append(img)}
+ if(i){img.alt=tr('March of Warriors 착장 ')+(i+1);img.decoding='async';frame.append(img)}
  const btn=document.createElement('button');btn.textContent='0'+(i+1);btn.setAttribute('aria-label',(i+1)+tr('번 착장'));btn.onclick=()=>go(i);get('steps').append(btn)
 })
 function display(i){
@@ -712,6 +795,7 @@ function paint(p){
  ;[...frame.children].forEach((el,k)=>{
  el.style.visibility=(k===i||innerWidth>900)?'visible':'hidden'
  if(!k)return
+ if(p>=k-.88&&!el.src)el.src=photo(looks[k][0])
  let fraction=innerWidth<=900 ? Number(k<=i) : Math.min(1,Math.max(0,(p-k+.76)/.52))
  el.style.clipPath='inset('+(100-100*fraction)+'% 0 0)'
  })
@@ -733,7 +817,7 @@ function measure(){
 }
 function go(i){
  i=(i+4)%4
- if(reduce.matches){paint(i);return}
+ if(reduce.matches||track.offsetHeight<=track.firstElementChild.offsetHeight){paint(i);return}
  scrollTo({top:track.offsetTop-get('progress').parentNode.offsetHeight+(track.offsetHeight-track.firstElementChild.offsetHeight)*(i===0?0:(i+2)/5),behavior:'smooth'})
 }
 get('prev').onclick=()=>go(index-1);get('next').onclick=()=>go(index+1)
@@ -746,7 +830,7 @@ frame.onclick=e=>{
 fabric.onclick=()=>show(0,projects[0][2].indexOf(looks[index][1]))
 function schedule(){if(!queued){queued=true;requestAnimationFrame(measure)}}
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduce.addEventListener('change',schedule);measure()
-projects.forEach(([name,ko,ids,w,x,y,date],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}　↗</small><h3>${name}</h3><span class="project-date">${date}</span></button>`))
+projects.forEach(([name,ko,ids,w,x,y,date],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button id="${['collection','rococo','illusion'][i]}" onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}　↗</small><h3>${name}</h3><span class="project-date">${date}</span></button>`))
 let group,pos
 function openStyling(i){
 
@@ -764,7 +848,7 @@ viewer.ontouchend=e=>{let dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>
 viewer.onclick=e=>{if(e.target===viewer){const r=viewer.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close()}}
 if('IntersectionObserver' in window&&!reduce.matches){
  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('waiting');io.unobserve(e.target)}}),{threshold:.06})
- document.querySelectorAll('#gallery button,.metric,.discovery').forEach(el=>{el.classList.add('waiting');io.observe(el)})
+ document.querySelectorAll('.metric,.discovery').forEach(el=>{el.classList.add('waiting');io.observe(el)})
 }
 const salesFigure=document.querySelector('.sales-figure')
 if('IntersectionObserver' in window && !reduce.matches){
@@ -777,3 +861,72 @@ if('IntersectionObserver' in window && !reduce.matches){
  revealSales.observe(salesFigure)
 }
 get('prizes').innerHTML=[tr("2021 제2회 한국섬유패션디자인 콘테스트 패션 부문 특선"),tr("2021 제2회 한국섬유패션디자인 콘테스트 텍스타일 부문 특선"),tr("2019 제5회 서울국제일러스트레이션 공모전 특선 〈개화기〉"),tr("2018 제4회 서울국제일러스트레이션 공모전 입선"),tr("2017 제15회 서울미술대상전 입선")].map(s=>'<div class=row><span>'+s.slice(0,4)+'</span><div>'+s.slice(5)+'</div></div>').join('')
+if(typeof document.querySelectorAll==='function'&&document.body){
+ const copyLabel=['링크 복사','Copy link','Copier le lien'][column+1]
+ const copied=['복사 완료','Copied','Copié'][column+1]
+ const targets=['collection','rococo','illusion','styling','sales','discovery','campaign','research','operations','profile']
+ targets.forEach((id,i)=>{
+  const target=get(id)
+  if(!target)return
+  const link=document.createElement('button')
+  link.type='button';link.className='share';link.textContent=copyLabel+' ↗'
+  link.setAttribute('aria-live','polite')
+  link.onclick=async()=>{
+   const url=new URL(location.href)
+   url.hash=id
+   if(url.protocol==='file:'){target.scrollIntoView();return}
+   try{
+    await navigator.clipboard.writeText(url.href)
+    link.textContent=copied+' ✓'
+    setTimeout(()=>link.textContent=copyLabel+' ↗',1900)
+   }catch{window.prompt(copyLabel,url.href)}
+  }
+  if(i<3){
+   const dest=document.querySelectorAll('.permalinks a')[i]
+   if(dest&&location.protocol!=='file:'){
+    link.setAttribute('aria-label',projects[i][0]+' · '+copyLabel)
+    link.textContent=projects[i][0]+' ↗'
+    const title=link.textContent
+    link.addEventListener('click',()=>setTimeout(()=>link.textContent=title,2200))
+    dest.replaceWith(link)
+   }
+  }else if(location.protocol!=='file:'){
+   const place=target.querySelector('h2,h4,h5')
+   if(place)place.insertAdjacentElement('afterend',link)
+  }
+ })
+ const nav=[...document.querySelectorAll('header nav a')]
+ const timeline=[...document.querySelectorAll('#experience .row')]
+ const panels=[...document.querySelectorAll('.numbers>a,.study details,#gallery button,.vmd-grid figure,.cases>div,#experience .row')]
+ if('IntersectionObserver' in window){
+  const reveal=new IntersectionObserver(entries=>{
+   for(const item of entries)if(item.isIntersecting){
+    if(!reduce.matches&&item.target.animate)item.target.animate([{opacity:.48,transform:'translateY(15px)'},{opacity:1,transform:'none'}],{duration:520,easing:'cubic-bezier(.2,.65,.3,1)'})
+    reveal.unobserve(item.target)
+   }
+  },{threshold:.04})
+  panels.forEach(p=>reveal.observe(p))
+ }
+ let scheduled=false
+ function updateSection(){
+  scheduled=false
+  const active=nav.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=innerHeight*.34).pop()
+  nav.forEach(a=>{if(a===active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+  const row=timeline.filter(r=>r.getBoundingClientRect().top<=innerHeight*.56).pop()
+  timeline.forEach(r=>r.classList.toggle('now',r===row))
+ }
+ function refresh(){if(!scheduled){scheduled=true;requestAnimationFrame(updateSection)}}
+ addEventListener('scroll',refresh,{passive:true});addEventListener('resize',refresh);refresh()
+}
+if(document.body){
+ const toggle=get('menu-toggle')
+ function menu(open){
+  toggle.setAttribute('aria-expanded',String(open))
+  toggle.textContent=open?'CLOSE ×':'MENU +'
+ }
+ toggle.onclick=()=>menu(toggle.getAttribute('aria-expanded')!=='true')
+ document.addEventListener('click',e=>{if(!toggle.contains(e.target))menu(false)})
+ document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){menu(false);toggle.focus()}
+ })
+}
