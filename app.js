@@ -503,9 +503,9 @@ const translations={
   "Comfortable discussing everyday topics and exchanging opinions.",
   "Conversations courantes et échanges d’opinions."
  ],
- "기초 회화 · 프랑스 거주 7개월": [
-  "Basic everyday conversation, including shopping and directions, after seven months in France.",
-  "Échanges simples pour les achats et les itinéraires après sept mois en France."
+ "기초 회화 · 프랑스 거주 1년": [
+  "Basic everyday conversation, including shopping and directions, after a year in France.",
+  "Échanges simples pour les achats et les itinéraires après un an en France."
  ],
  "철릭의 허리선을 살리고 파란 원단 위에 긴 레이스를 덧댔습니다.": [
   "Long lace falls over blue cloth from a waist inspired by the traditional cheollik.",
@@ -527,9 +527,9 @@ const translations={
   "Suan Cho · Showroom manager",
   "Suan Cho · Responsable de showroom"
  ],
- "패션디자인을 전공했습니다. 페넥 쇼룸에서 일한 뒤 프랑스에 7개월 머물며 옷을 바잉했습니다. 로에일에서는 성수점을 거쳐 한남점에서 일하고 있습니다.": [
-  "I studied fashion design and worked at Fennec. I spent seven months in France, where I sourced clothing, then joined LOEIL in Seongsu. I now manage Hannam.",
-  "Après des études de stylisme et un poste chez Fennec, j’ai passé sept mois en France où j’ai travaillé dans les achats de mode. Chez LOEIL, j’ai commencé à Seongsu et je dirige aujourd’hui le showroom de Hannam."
+ "패션디자인을 전공했습니다. 페넥 쇼룸에서 일한 뒤 프랑스에서 1년간 지냈습니다. 그동안 현지에서 옷을 바잉했습니다. 로에일에서는 성수점을 거쳐 한남점에서 일하고 있습니다.": [
+  "I studied fashion design and worked at Fennec. I spent a year in France, where I sourced clothing, then joined LOEIL in Seongsu. I now manage Hannam.",
+  "Après des études de stylisme et un poste chez Fennec, j’ai passé un an en France où j’ai travaillé dans les achats de mode. Chez LOEIL, j’ai commencé à Seongsu et je dirige aujourd’hui le showroom de Hannam."
  ],
  "성수점 운영과 신입 교육": [
   "Seongsu operations and staff training",
