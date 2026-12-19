@@ -149,3 +149,27 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 .display-photo span{position:absolute;bottom:12px;right:12px;border-radius:50%;background:#fff;color:#202734;font-size:18px;line-height:36px;width:36px}
 @media(hover:hover){.display-photo:hover img{transform:scale(1.035)}}
 @media(max-width:760px){#gallery{grid-template-columns:1fr;gap:36px}#gallery h3{margin:8px 0;font-size:32px}#viewer #title{font-size:14px;max-width:72%}}
+.view-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:32px;font-size:13px;color:#624b42}
+.view-tools+.vmd-grid{margin-top:18px;align-items:start}
+.vmd-grid figure,.vmd-grid .display-photo,#gallery button,.stage>*{min-width:0;max-width:100%}
+.vmd-grid .display-photo{display:block;position:relative;aspect-ratio:3/4;flex:none;isolation:isolate;contain:paint}
+.vmd-grid .display-photo img{position:absolute;inset:0;object-fit:contain;object-position:50% 50%;transform:none}
+.vmd-grid .display-photo:hover span{background:#262626;color:white}
+#gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+#gallery button{display:block;width:100%;overflow:hidden}
+#gallery .crop{width:100%;isolation:isolate;contain:paint}
+#portrait .turn img{transition:none}
+@media(max-width:900px){
+.vmd-grid,#gallery{grid-template-columns:minmax(0,1fr);gap:42px;width:100%;max-width:540px;margin-inline:auto}
+.vmd-grid figure{display:block;width:100%}.view-tools{max-width:540px;margin-inline:auto}
+#portrait{isolation:isolate;contain:paint}
+}
+@media(max-width:800px) and (min-height:561px){
+.stage{grid-template-columns:minmax(0,42fr) minmax(0,58fr);grid-template-rows:minmax(0,1fr) auto 54px}
+.stage aside{grid-template-columns:minmax(0,1fr) 22vw;row-gap:2px}
+.stage #portrait{max-height:100%;width:auto;max-width:100%}
+.stage #angles input{min-width:0}
+.stage .intro h1{font-size:min(17vw,12svh)}
+.stage #fabric{align-self:center}
+}
+@media(max-width:800px) and (max-height:710px){.stage .intro p,.stage #angles small{display:none}.stage aside{padding-block:6px}}
