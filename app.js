@@ -719,7 +719,7 @@ frame.onclick=e=>{
 fabric.onclick=()=>show(0,projects[0][2].indexOf(looks[index][1]))
 function schedule(){if(!queued){queued=true;requestAnimationFrame(measure)}}
 addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduce.addEventListener('change',schedule);measure()
-projects.forEach(([name,ko,ids,w,x,y,date],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button id="${['collection','rococo','illusion'][i]}" onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}　↗</small><h3>${name}</h3><span class="project-date">${date}</span></button>`))
+projects.forEach(([name,ko,ids,w,x,y,date],i)=>get('gallery').insertAdjacentHTML('beforeend',`<button onclick="show(${i})"><span class=crop style="--w:${w}%;--x:${x}%;--y:${y}%"><img loading="lazy" alt="" src="${photo(ids[0])}"></span><small>0${i+1} / ${ko}</small><h3>${name}</h3><span class="project-date">${date}</span></button>`))
 let group,pos
 function openStyling(i){
 

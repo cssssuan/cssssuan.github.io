@@ -1,5 +1,11 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script>
 (() => {
+  function clearOldProjectLink() {
+    if (!/^#(collection|rococo|illusion)(?:ㅍ|%E3%85%8D)?$/i.test(location.hash)) return
+    try { history.replaceState(history.state, '', location.href.split('#')[0]) } catch {}
+  }
+  clearOldProjectLink()
+  addEventListener('hashchange', clearOldProjectLink)
   const nav = performance.getEntriesByType?.('navigation')[0]
   const reload = nav ? nav.type === 'reload' : performance.navigation?.type === 1
   if (!reload) return
@@ -166,4 +172,4 @@
 
 </main><footer>© SUAN CHO　조수안<a href="#top">맨 위로 ↑</a></footer>
 <dialog id=viewer aria-labelledby="title"><div class=bar><span id=title></span><button onclick="viewer.close()">닫기 ×</button></div><img id=slide alt=""><div class=bar><button onclick="move(-1)">← 이전</button><span id=count></span><button onclick="move(1)">다음 →</button></div></dialog>
-<script src="app.js?v=86be856ae929"></script></body></html>
+<script src="app.js?v=ad16b040bbcb"></script></body></html>
