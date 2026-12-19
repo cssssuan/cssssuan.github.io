@@ -396,10 +396,6 @@ const translations={
   "and style the entrance.",
   "et compose les tenues de l’entrée."
  ],
- "네 벌의 옷에 쓴 원단과 와이어 니팅 ↗": [
-  "See my wire knitting and fabrics for four looks ↗",
-  "Maille métallique et tissus des quatre tenues ↗"
- ],
  "제가 맡은 로에일 쇼룸 입구 코디 세 가지입니다.": [
   "I styled the entrance at LOEIL, looking at how each outfit read inside the black frame and comparing the colours on display with units sold.",
   "Chez LOEIL, j’ai composé les silhouettes de l’entrée en tenant compte du cadre noir, puis comparé les couleurs exposées aux ventes."
