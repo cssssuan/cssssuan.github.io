@@ -177,7 +177,7 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 /* Personal profile */
 #locale{font:600 12px var(--sc-type);border:0;background:transparent;color:inherit;padding:8px 0;cursor:pointer}
 .bio{display:grid;grid-template-columns:minmax(140px,25%) minmax(0,1fr);align-items:center;gap:7vw;border-top:1px solid #ced4dc}
-.portrait-slot{display:grid;place-items:center;aspect-ratio:3/4;background:linear-gradient(145deg,#e3ebf1,#b8cad9);color:#365778;font:italic 8vw var(--sc-type);letter-spacing:-.09em;padding-right:.09em}
+.portrait-slot{display:grid;place-items:center;aspect-ratio:3/4;background:linear-gradient(145deg,#e3ebf1,#b8cad9);color:#365778;font:500 clamp(11px,1vw,15px)/1.5 "Noto Sans KR",sans-serif;letter-spacing:-.02em;text-align:center}
 .bio h2{margin:.2em 0 .4em}
 .bio h3{font:600 clamp(17px,1.5vw,25px)/1.5 var(--sc-type);letter-spacing:-.03em;margin:0}
 .bio p{max-width:39em;line-height:1.8;word-break:keep-all;margin:1em 0 2em}
@@ -186,7 +186,7 @@ aside small{display:none}aside h2{font-size:clamp(23px,6vw,36px);margin:0}aside 
 .bio-links a:first-child,.bio-links a:hover{background:#304964;color:white}
 html:not(:lang(ko)) body{overflow-wrap:anywhere;word-break:normal}
 @media(max-width:720px){
-.bio{grid-template-columns:1fr;gap:22px}.portrait-slot{width:28vw;font-size:11vw}
+.bio{grid-template-columns:1fr;gap:22px}.portrait-slot{width:28vw;font-size:11px}
 header nav{min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 header{gap:10px}header>a,#locale{flex:none}
 }
@@ -201,9 +201,9 @@ nav a{padding:10px 0}
 nav a[aria-current]{box-shadow:inset 0 -2px currentColor}
 .position{display:block;font:600 clamp(12px,1.08vw,17px)/1.55 var(--sc-type);color:var(--secondary);max-width:22em}
 .quick{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;pointer-events:auto}
-.quick a,.share,.permalinks a{font:600 13px/1.45 var(--sc-type);padding:10px 0;border-bottom:1px solid}
+.quick a{font:600 13px/1.45 var(--sc-type);padding:10px 0;border-bottom:1px solid}
 .quick a:first-child{background:var(--ink);color:var(--paper);padding:11px 16px;border:0}
-.quick a:hover,.numbers a:hover,.share:hover{opacity:.76}
+.quick a:hover,.numbers a:hover{opacity:.76}
 #brief{background:#e9eff3;color:var(--ink)}
 #brief h2{margin-bottom:18px}
 #brief p{line-height:1.85;max-width:46em;color:inherit}
@@ -223,10 +223,6 @@ nav a[aria-current]{box-shadow:inset 0 -2px currentColor}
 .study summary span{font:600 clamp(16px,1.35vw,22px)/1.55 var(--sc-type);letter-spacing:-.025em}
 .study details p{margin:0 0 12px;font-size:15px}
 .study .link{font-size:13px;margin:0 0 24px}
-.permalinks{display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:24px}
-.share{font-size:12px;opacity:.85;margin-bottom:12px;letter-spacing:.02em}
-#sales .share{color:#d4e9fb}
-#sales h2:has(+.share),h4:has(+.share),h5:has(+.share){margin-bottom:5px}
 #experience .row{position:relative;padding-left:26px;border-left:1px solid var(--faint)}
 #experience .row:before{content:'';position:absolute;left:-5px;top:27px;background:var(--secondary);width:9px;height:9px;border-radius:50%}
 #experience .now:before{box-shadow:0 0 0 6px #749eca40}
@@ -324,7 +320,6 @@ small{font-weight:500;letter-spacing:.09em;line-height:1.5}
 #styling{--sc-type:Arial,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-family:var(--sc-type)}
 #styling:lang(ko) p{letter-spacing:-.018em;line-height:1.8}
 #styling:lang(ko) h3{letter-spacing:-.035em;line-height:1.45;font-weight:600}
-#styling .share:hover{opacity:.85;color:inherit}
 
 /* Keep the chart baseline fixed during hover and the initial reveal. */
 @media (any-hover:hover) and (any-pointer:fine){
@@ -342,7 +337,7 @@ small{font-weight:500;letter-spacing:.09em;line-height:1.5}
  .sales-bars>div:hover>strong{top:-42px}
 }
 
-h2,.study h3,header strong,.portrait-slot{font-family:Georgia,"Times New Roman",serif}
+h2,.study h3,header strong{font-family:Georgia,"Times New Roman",serif}
 @media (prefers-reduced-motion:no-preference){
  #experience .row::before{transition:box-shadow .23s ease,transform .32s cubic-bezier(.18,1.75,.42,1)}
  #experience .row.now::before{transform:scale(1.16)}

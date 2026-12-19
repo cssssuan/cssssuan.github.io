@@ -1,4 +1,5 @@
 const translations={
+ "증명사진 넣기":["Add photo","Ajouter une photo"],
  "Suan Cho — 조수안 · Fashion & Customer Experience": [
   "Suan Cho · Fashion & Customer Experience",
   "Suan Cho · Mode et expérience client"
@@ -750,39 +751,6 @@ if('IntersectionObserver' in window && !reduce.matches){
 }
 get('prizes').innerHTML=[tr("2021 제2회 한국섬유패션디자인 콘테스트 패션 부문 특선"),tr("2021 제2회 한국섬유패션디자인 콘테스트 텍스타일 부문 특선"),tr("2019 제5회 서울국제일러스트레이션 공모전 특선 〈개화기〉"),tr("2018 제4회 서울국제일러스트레이션 공모전 입선"),tr("2017 제15회 서울미술대상전 입선")].map(s=>'<div class=row><span>'+s.slice(0,4)+'</span><div>'+s.slice(5)+'</div></div>').join('')
 if(typeof document.querySelectorAll==='function'&&document.body){
- const copyLabel=['링크 복사','Copy link','Copier le lien'][column+1]
- const copied=['복사 완료','Copied','Copié'][column+1]
- const targets=['collection','rococo','illusion','styling','sales','discovery','campaign','research','operations','profile']
- targets.forEach((id,i)=>{
-  const target=get(id)
-  if(!target)return
-  const link=document.createElement('button')
-  link.type='button';link.className='share';link.textContent=copyLabel+' ↗'
-  link.setAttribute('aria-live','polite')
-  link.onclick=async()=>{
-   const url=new URL(location.href)
-   url.hash=id
-   if(url.protocol==='file:'){target.scrollIntoView();return}
-   try{
-    await navigator.clipboard.writeText(url.href)
-    link.textContent=copied+' ✓'
-    setTimeout(()=>link.textContent=copyLabel+' ↗',1900)
-   }catch{window.prompt(copyLabel,url.href)}
-  }
-  if(i<3){
-   const dest=document.querySelectorAll('.permalinks a')[i]
-   if(dest&&location.protocol!=='file:'){
-    link.setAttribute('aria-label',projects[i][0]+' · '+copyLabel)
-    link.textContent=projects[i][0]+' ↗'
-    const title=link.textContent
-    link.addEventListener('click',()=>setTimeout(()=>link.textContent=title,2200))
-    dest.replaceWith(link)
-   }
-  }else if(location.protocol!=='file:'){
-   const place=target.querySelector('h2,h4,h5')
-   if(place)place.insertAdjacentElement('afterend',link)
-  }
- })
  const nav=[...document.querySelectorAll('header nav a')]
  const timeline=[...document.querySelectorAll('#experience .row')]
  let hoveredJob=null
