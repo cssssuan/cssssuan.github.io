@@ -563,14 +563,6 @@ const translations={
   "Chinese-speaking shoppers asked how to order from home. I reviewed seven fashion brands on Xiaohongshu and proposed using product tabs to reconnect visitors with items they had tried.",
   "Des clients sinophones souhaitaient commander depuis chez eux. Après avoir étudié sept marques sur Xiaohongshu, j’ai proposé des fiches produits pour retrouver les pièces vues en boutique."
  ],
- "효과를 확인하려면": [
-  "Proposal and measurement",
-  "Proposition et évaluation"
- ],
- "실행한다면 상품 조회 수, 구매 링크 클릭 수, 재구매 건수를 따로 비교할 수 있습니다.": [
-  "Customers could discover items before visiting and find them again afterwards. I would track product views, purchase clicks and repeat orders separately.",
-  "Les clients pourraient découvrir les pièces avant la visite puis les retrouver ensuite. Je suivrais les vues, les clics d’achat et les commandes répétées."
- ],
  "성수 쇼룸 근무": [
   "Seongsu showroom",
   "Showroom de Seongsu"

@@ -337,3 +337,20 @@ aside h2{font-size:min(3.85vw,6.2svh)}
 #styling:lang(ko) p{letter-spacing:-.018em;line-height:1.8}
 #styling:lang(ko) h3{letter-spacing:-.035em;line-height:1.45;font-weight:600}
 #styling .share:hover{opacity:.85;color:inherit}
+
+/* Lift the entire bar and its value together without stretching the data. */
+@media (any-hover:hover) and (any-pointer:fine){
+ .sales-bars>div:hover::before{filter:brightness(1.12)}
+ .sales-bars>div:hover>span{color:white}
+}
+@media (any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference){
+ .sales-bars>div::before,.sales-bars>div>strong{
+  translate:0 0;
+  transition:translate .25s ease-out,filter .2s ease-out,box-shadow .25s ease-out;
+ }
+ .sales-bars>div:hover::before,.sales-bars>div:hover>strong{
+  translate:0 -8px;
+  transition:translate .42s cubic-bezier(.22,1.95,.38,1),filter .18s ease-out,box-shadow .2s ease-out;
+ }
+ .sales-bars>div:hover::before{box-shadow:0 7px 12px -4px #09152199}
+}
